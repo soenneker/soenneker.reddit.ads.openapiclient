@@ -2961,6 +2961,7 @@
               "examples": [
                 "1e200a0b-4e98-32cc-dd47-3006e4c85bb2"
               ],
+              "title": "BusinessID",
               "type": "string",
               "description": "The business ID.",
               "format": "uuid"
@@ -3664,6 +3665,7 @@
             "description": "The creative asset upload ID.",
             "required": true,
             "schema": {
+              "title": "CreativeAssetUploadID",
               "maxLength": 128,
               "minLength": 8,
               "type": "string",
@@ -16586,6 +16588,7 @@
             "$ref": "#/components/schemas/AppViewAttributionWindow"
           },
           "business_id": {
+            "title": "BusinessID",
             "type": "string",
             "description": "The business ID.",
             "format": "uuid",
@@ -16595,6 +16598,7 @@
             "$ref": "#/components/schemas/ClickAttributionWindow"
           },
           "created_at": {
+            "title": "CreatedAt",
             "type": "string",
             "description": "When this entity was created ([ISO 8601](https://www.iso.org/iso-8601-date-and-time-format.html)).",
             "format": "date-time",
@@ -16777,6 +16781,7 @@
             "$ref": "#/components/schemas/AppViewAttributionWindow"
           },
           "business_id": {
+            "title": "BusinessID",
             "type": "string",
             "description": "The business ID.",
             "format": "uuid",
@@ -16786,6 +16791,7 @@
             "$ref": "#/components/schemas/ClickAttributionWindow"
           },
           "created_at": {
+            "title": "CreatedAt",
             "type": "string",
             "description": "When this entity was created ([ISO 8601](https://www.iso.org/iso-8601-date-and-time-format.html)).",
             "format": "date-time",
@@ -17073,6 +17079,7 @@
             "PENDING_REVIEW"
           ]
         ],
+        "title": "DeliveryStatus",
         "type": [
           "null",
           "array"
@@ -17464,6 +17471,7 @@
         "description": "When the ad group will begin to deliver ([ISO 8601](https://www.iso.org/iso-8601-date-and-time-format.html)). Required if \u0060end_time\u0060 is set. If \u0060null\u0060, the ad group will run continuously starting today. For ad groups in a campaign with a start time in the future, this must match or be later than the campaign start time."
       },
       "ComponentsSchemaDeviceTarget": {
+        "title": "DeviceTarget",
         "type": "object",
         "properties": {
           "label_map": {
@@ -17640,6 +17648,7 @@
         }
       },
       "ComponentsSchemaTargeting": {
+        "title": "Targeting",
         "type": "object",
         "properties": {
           "carriers": {
@@ -18064,6 +18073,7 @@
         "description": "The saved audience ID."
       },
       "ComponentsSchemaTimeBlock": {
+        "title": "TimeBlock",
         "type": "object",
         "properties": {
           "end_day": {
@@ -18155,6 +18165,7 @@
         }
       },
       "ShoppingTargeting": {
+        "title": "ShoppingTargeting",
         "type": [
           "object",
           "null"
@@ -18252,6 +18263,7 @@
         ]
       },
       "ComponentsSchemaSkadnetworkMetadata": {
+        "title": "SkadnetworkMetadata",
         "type": [
           "null",
           "object"
@@ -18303,6 +18315,7 @@
             "$ref": "#/components/schemas/ConfiguredStatus"
           },
           "created_at": {
+            "title": "CreatedAt",
             "type": "string",
             "description": "When this entity was created ([ISO 8601](https://www.iso.org/iso-8601-date-and-time-format.html)).",
             "format": "date-time",
@@ -18436,6 +18449,7 @@
             "$ref": "#/components/schemas/ConfiguredStatus"
           },
           "created_at": {
+            "title": "CreatedAt",
             "type": "string",
             "description": "When this entity was created ([ISO 8601](https://www.iso.org/iso-8601-date-and-time-format.html)).",
             "format": "date-time",
@@ -18524,6 +18538,7 @@
         ]
       },
       "ComponentsSchemaPagination": {
+        "title": "Pagination",
         "type": "object",
         "properties": {
           "next_url": {
@@ -18563,6 +18578,7 @@
         ]
       },
       "ComponentsSchemaTargetingRmax": {
+        "title": "RedditMaxAdGroupTargeting",
         "type": "object",
         "properties": {
           "carriers": {
@@ -18832,7 +18848,6 @@
         "unevaluatedProperties": {
           "not": {}
         },
-        "title": "RedditMaxAdGroupTargeting",
         "description": "Audience signals and controls for an automated Reddit Max ad group.\n\nAt least one of \u0060communities\u0060, \u0060interests\u0060, \u0060keywords\u0060, or\n\u0060custom_audience_ids\u0060 must be a non-empty array. Reddit uses those values as\nseed signals for automated targeting. Geolocations and exclusion fields\nremain hard controls. The service enforces the cross-field seed requirement\nand returns a \u0060400\u0060 response when it is not met.\n"
       },
       "ComponentsSchemaAssetLibraryAssetId": {
@@ -19750,6 +19765,7 @@
         ]
       },
       "ComponentsSchemaAdProduct": {
+        "title": "AdProduct",
         "type": "object",
         "properties": {
           "product_id": {
@@ -19834,6 +19850,7 @@
             "$ref": "#/components/schemas/ComponentsSchemaAdBaseConfiguredStatus"
           },
           "created_at": {
+            "title": "CreatedAt",
             "type": "string",
             "description": "When this entity was created ([ISO 8601](https://www.iso.org/iso-8601-date-and-time-format.html)).",
             "format": "date-time",
@@ -20037,6 +20054,7 @@
             "$ref": "#/components/schemas/ComponentsSchemaAdBaseConfiguredStatus"
           },
           "created_at": {
+            "title": "CreatedAt",
             "type": "string",
             "description": "When this entity was created ([ISO 8601](https://www.iso.org/iso-8601-date-and-time-format.html)).",
             "format": "date-time",
@@ -20472,6 +20490,7 @@
         "additionalProperties": false
       },
       "ShoppingTargeting2": {
+        "title": "ShoppingTargeting",
         "type": "object",
         "properties": {
           "conversion_event_types": {
@@ -20872,6 +20891,7 @@
         "description": "The age targeting settings for the ad group."
       },
       "ComponentsSchemaForecastingTargeting": {
+        "title": "ForecastingTargeting",
         "type": "object",
         "properties": {
           "carriers": {
@@ -21242,6 +21262,7 @@
         }
       },
       "ComponentsSchemaDeliveryEstimateBoundsInteger": {
+        "title": "DeliveryEstimateBoundsInteger",
         "required": [
           "point_estimate",
           "lower_bound",
@@ -21271,6 +21292,7 @@
         "additionalProperties": false
       },
       "ComponentsSchemaAudienceAnalysis": {
+        "title": "AudienceAnalysis",
         "required": [
           "target_size"
         ],
@@ -21284,6 +21306,7 @@
         "description": "The estimated size of the available audience based on the plan\u0027s targeting settings."
       },
       "ComponentsSchemaPlanningMetricsDataPoint": {
+        "title": "PlanningMetricsDataPoint",
         "required": [
           "budget",
           "reach"
@@ -21302,6 +21325,7 @@
         "additionalProperties": false
       },
       "ComponentsSchemaPlanningMetricPointEstimate": {
+        "title": "PlanningMetricPointEstimate",
         "required": [
           "point_estimate"
         ],
@@ -21318,6 +21342,7 @@
         "description": "The point estimate for a campaign plan metric."
       },
       "ComponentsSchemaPlanningMetricsProjections": {
+        "title": "PlanningMetricsProjections",
         "required": [
           "budget",
           "impressions",
@@ -21388,6 +21413,7 @@
             "$ref": "#/components/schemas/ComponentsSchemaCampaignConfiguredStatus"
           },
           "created_at": {
+            "title": "CreatedAt",
             "type": "string",
             "description": "When this entity was created ([ISO 8601](https://www.iso.org/iso-8601-date-and-time-format.html)).",
             "format": "date-time",
@@ -22246,6 +22272,7 @@
         ]
       },
       "ComponentsSchemaEngagementAudienceConfig": {
+        "title": "EngagementAudienceConfig",
         "required": [
           "tracking_types",
           "lookback_window_days",
@@ -22283,6 +22310,7 @@
         "description": "Configuration for an ENGAGEMENT_RETARGETING audience. Required when type is ENGAGEMENT_RETARGETING."
       },
       "ComponentsSchemaLookalikeConfig": {
+        "title": "LookalikeConfig",
         "required": [
           "source_audience_id",
           "audience_size"
@@ -22304,6 +22332,7 @@
         "description": "Configuration for a Lookalike audience. Required when the Custom Audience Type is LOOKALIKE."
       },
       "ComponentsSchemaPixelAudienceConfig": {
+        "title": "PixelAudienceConfig",
         "required": [
           "targetings",
           "lookback_window_days"
@@ -22488,6 +22517,7 @@
             "readOnly": true
           },
           "created_at": {
+            "title": "CreatedAt",
             "type": "string",
             "description": "When this entity was created ([ISO 8601](https://www.iso.org/iso-8601-date-and-time-format.html)).",
             "format": "date-time",
@@ -22654,6 +22684,7 @@
             "$ref": "#/components/schemas/BusinessId2"
           },
           "created_at": {
+            "title": "CreatedAt",
             "type": "string",
             "description": "When this entity was created ([ISO 8601](https://www.iso.org/iso-8601-date-and-time-format.html)).",
             "format": "date-time",
@@ -22763,6 +22794,7 @@
         }
       },
       "ComponentsSchemaPixelAudienceConfigCreate": {
+        "title": "PixelAudienceConfigCreate",
         "required": [
           "targetings",
           "lookback_window_days",
@@ -22869,6 +22901,7 @@
         }
       },
       "ComponentsSchemaEngagementAudienceConfigCreate": {
+        "title": "EngagementAudienceConfigCreate",
         "required": [
           "tracking_types",
           "lookback_window_days",
@@ -22989,6 +23022,7 @@
             "$ref": "#/components/schemas/BusinessId2"
           },
           "created_at": {
+            "title": "CreatedAt",
             "type": "string",
             "description": "When this entity was created ([ISO 8601](https://www.iso.org/iso-8601-date-and-time-format.html)).",
             "format": "date-time",
@@ -23069,6 +23103,7 @@
             "$ref": "#/components/schemas/BusinessId2"
           },
           "created_at": {
+            "title": "CreatedAt",
             "type": "string",
             "description": "When this entity was created ([ISO 8601](https://www.iso.org/iso-8601-date-and-time-format.html)).",
             "format": "date-time",
@@ -23295,6 +23330,7 @@
         "additionalProperties": false
       },
       "ComponentsSchemaAudienceRange": {
+        "title": "AudienceRange",
         "required": [
           "min",
           "max"
@@ -23316,6 +23352,7 @@
         "description": "Estimated targetable audience size range over a fixed 30-day period."
       },
       "ComponentsSchemaDeliveryEstimate": {
+        "title": "DeliveryEstimate",
         "required": [
           "min",
           "max"
@@ -23477,6 +23514,7 @@
         "additionalProperties": false
       },
       "ComponentsSchemaAdAccountHistoryFilter": {
+        "title": "AdAccountHistoryFilter",
         "type": "object",
         "properties": {
           "start_time": {
@@ -23563,6 +23601,7 @@
         "additionalProperties": false
       },
       "ComponentsSchemaPaginationWithDetails": {
+        "title": "PaginationWithDetails",
         "type": "object",
         "properties": {
           "next_url": {
@@ -23676,6 +23715,7 @@
             "description": "A list of questions the user can fill out. At least one question must be required.\n\u003E **Note:** Company emails and names aren\u0027t validated by Reddit. Set up the [Reddit Leads Ads Zapier integration](https://business.reddithelp.com/s/article/set-up-the-reddit-lead-ads-zapier-integration) for validation.\n"
           },
           "created_at": {
+            "title": "CreatedAt",
             "type": "string",
             "description": "When this entity was created ([ISO 8601](https://www.iso.org/iso-8601-date-and-time-format.html)).",
             "format": "date-time",
@@ -23759,6 +23799,7 @@
         "type": "object",
         "properties": {
           "business_id": {
+            "title": "BusinessID",
             "type": "string",
             "description": "The business ID.",
             "format": "uuid",
@@ -23782,6 +23823,7 @@
             "description": "The Pixel\u0027s human-readable name."
           },
           "created_at": {
+            "title": "CreatedAt",
             "type": "string",
             "description": "When this entity was created ([ISO 8601](https://www.iso.org/iso-8601-date-and-time-format.html)).",
             "format": "date-time",
@@ -27207,6 +27249,7 @@
         }
       },
       "ComponentsSchemaConversionMetrics": {
+        "title": "ConversionMetrics",
         "type": "object",
         "properties": {
           "conversion_field": {
@@ -27283,6 +27326,7 @@
         }
       },
       "ComponentsSchemaConversionCustomEventMetric": {
+        "title": "ConversionCustomEventMetric",
         "required": [
           "metric_type"
         ],
@@ -27309,6 +27353,7 @@
         "description": "A single metric to return for a name-keyed conversion custom event, broken down by one or more action sources.\nAn empty \u0060action_sources\u0060 defaults to \u0060WEBSITE\u0060.\n"
       },
       "ComponentsSchemaConversionCustomEvent": {
+        "title": "ConversionCustomEvent",
         "required": [
           "name",
           "metrics"
@@ -27335,6 +27380,7 @@
         "description": "A name-keyed (\u0022multi-pixel\u0022) conversion custom event to request in a report. Use this structure going forward instead of the legacy slot-based custom event metrics (\u0060CONVERSION_CUSTOM_EVENT_1_*\u0060 ... \u0060CONVERSION_CUSTOM_EVENT_20_*\u0060). \n\n\u003E **Note:** Slot-based metrics remain available as report \u0060fields\u0060 for backward compatibility, but are planned for sunset in Ads API v4.\n"
       },
       "ComponentsSchemaConversionCustomEventAttributionOption": {
+        "title": "ConversionCustomEventAttributionOption",
         "type": "object",
         "properties": {
           "label": {
@@ -27356,6 +27402,7 @@
         "description": "The value for this custom event metric under an alternate attribution setting."
       },
       "ComponentsSchemaConversionCustomEventDatum": {
+        "title": "ConversionCustomEventDatum",
         "type": "object",
         "properties": {
           "metric_type": {
@@ -27386,6 +27433,7 @@
         "description": "A single value for a name-keyed conversion custom event, for 1 metric and (optionally) 1 action source."
       },
       "ComponentsSchemaConversionCustomEventResult": {
+        "title": "ConversionCustomEventResult",
         "type": "object",
         "properties": {
           "values": {
@@ -39464,6 +39512,7 @@
             "readOnly": true
           },
           "created_at": {
+            "title": "CreatedAt",
             "type": "string",
             "description": "When this entity was created ([ISO 8601](https://www.iso.org/iso-8601-date-and-time-format.html)).",
             "format": "date-time",
@@ -39804,6 +39853,7 @@
             "$ref": "#/components/schemas/CampaignObjectiveType"
           },
           "created_at": {
+            "title": "CreatedAt",
             "type": "string",
             "description": "When this entity was created ([ISO 8601](https://www.iso.org/iso-8601-date-and-time-format.html)).",
             "format": "date-time",
@@ -39954,6 +40004,7 @@
         "readOnly": true
       },
       "SkadnetworkMetadata2": {
+        "title": "SkadnetworkMetadata",
         "type": "object",
         "properties": {
           "status": {
@@ -40064,6 +40115,7 @@
             "description": "The ID of the ad group this ad belongs to."
           },
           "created_at": {
+            "title": "CreatedAt",
             "type": "string",
             "description": "When this entity was created ([ISO 8601](https://www.iso.org/iso-8601-date-and-time-format.html)).",
             "format": "date-time",
@@ -40632,6 +40684,7 @@
             "description": "The business\u0027s country code ([ISO 3166-1 alpha-2](https://www.iso.org/iso-3166-country-codes.html)). If unavailable, set to \u0060Other\u0060."
           },
           "created_at": {
+            "title": "CreatedAt",
             "type": "string",
             "description": "When this entity was created ([ISO 8601](https://www.iso.org/iso-8601-date-and-time-format.html)).",
             "format": "date-time",
@@ -40649,6 +40702,7 @@
             "description": "The ID of the member that created the business."
           },
           "id": {
+            "title": "BusinessID",
             "type": "string",
             "description": "The business ID.",
             "format": "uuid",
@@ -40781,6 +40835,7 @@
             "$ref": "#/components/schemas/ComponentsSchemaAdAccountAppViewAttributionWindow"
           },
           "business_id": {
+            "title": "BusinessID",
             "type": "string",
             "description": "The business ID.",
             "format": "uuid",
@@ -40790,6 +40845,7 @@
             "$ref": "#/components/schemas/ComponentsSchemaAdAccountClickAttributionWindow"
           },
           "created_at": {
+            "title": "CreatedAt",
             "type": "string",
             "description": "When this entity was created ([ISO 8601](https://www.iso.org/iso-8601-date-and-time-format.html)).",
             "format": "date-time",
@@ -40895,6 +40951,7 @@
         "additionalProperties": false
       },
       "ComponentsSchemaActor": {
+        "title": "Actor",
         "type": "object",
         "properties": {
           "id": {
@@ -40971,6 +41028,7 @@
         }
       },
       "ComponentsSchemaAsset": {
+        "title": "Asset",
         "type": "object",
         "properties": {
           "id": {
@@ -40998,6 +41056,7 @@
             "description": "The product catalog ID."
           },
           "business_id": {
+            "title": "BusinessID",
             "type": "string",
             "description": "The business ID.",
             "format": "uuid",
@@ -41044,6 +41103,7 @@
             "$ref": "#/components/schemas/ComponentsSchemaProductCatalogSummary"
           },
           "created_at": {
+            "title": "CreatedAt",
             "type": "string",
             "description": "When this entity was created ([ISO 8601](https://www.iso.org/iso-8601-date-and-time-format.html)).",
             "format": "date-time",
@@ -41621,6 +41681,7 @@
             "description": "The product ID this issue relates to."
           },
           "created_at": {
+            "title": "CreatedAt",
             "type": "string",
             "description": "When this entity was created ([ISO 8601](https://www.iso.org/iso-8601-date-and-time-format.html)).",
             "format": "date-time",
@@ -41639,6 +41700,7 @@
         "type": "object",
         "properties": {
           "id": {
+            "title": "CreativeAssetUploadID",
             "maxLength": 128,
             "minLength": 8,
             "type": "string",
@@ -41985,6 +42047,7 @@
         "type": "object",
         "properties": {
           "id": {
+            "title": "CreativeAssetUploadID",
             "maxLength": 128,
             "minLength": 8,
             "type": "string",
@@ -42244,6 +42307,7 @@
         ]
       },
       "ComponentsSchemaIndustry": {
+        "title": "Industry",
         "type": "object",
         "properties": {
           "id": {
@@ -42706,6 +42770,7 @@
             "description": "The post\u0027s content. Image, video, and text posts support only 1 item."
           },
           "created_at": {
+            "title": "CreatedAt",
             "type": "string",
             "description": "When this entity was created ([ISO 8601](https://www.iso.org/iso-8601-date-and-time-format.html)).",
             "format": "date-time",
@@ -43051,6 +43116,7 @@
             "$ref": "#/components/schemas/ComponentsSchemaCatalogImportSummary"
           },
           "created_at": {
+            "title": "CreatedAt",
             "type": "string",
             "description": "When this entity was created ([ISO 8601](https://www.iso.org/iso-8601-date-and-time-format.html)).",
             "format": "date-time",
@@ -43135,6 +43201,7 @@
             "$ref": "#/components/schemas/ComponentsSchemaProductFeedSchedule"
           },
           "created_at": {
+            "title": "CreatedAt",
             "type": "string",
             "description": "When this entity was created ([ISO 8601](https://www.iso.org/iso-8601-date-and-time-format.html)).",
             "format": "date-time",
@@ -43189,6 +43256,7 @@
             "$ref": "#/components/schemas/ComponentsSchemaProductSetSummary"
           },
           "created_at": {
+            "title": "CreatedAt",
             "type": "string",
             "description": "When this entity was created ([ISO 8601](https://www.iso.org/iso-8601-date-and-time-format.html)).",
             "format": "date-time",
@@ -43506,6 +43574,7 @@
         }
       },
       "ComponentsSchemaProductIssue": {
+        "title": "ProductIssue",
         "type": "object",
         "properties": {
           "field": {
@@ -43964,6 +44033,7 @@
             "$ref": "#/components/schemas/ComponentsSchemaProductReddit"
           },
           "created_at": {
+            "title": "CreatedAt",
             "type": "string",
             "description": "When this entity was created ([ISO 8601](https://www.iso.org/iso-8601-date-and-time-format.html)).",
             "format": "date-time",
@@ -44249,6 +44319,7 @@
         "type": "object",
         "properties": {
           "id": {
+            "title": "CreativeAssetUploadID",
             "maxLength": 128,
             "minLength": 8,
             "type": "string",
@@ -44257,6 +44328,7 @@
             "example": "t2_123456789001232"
           },
           "reference_id": {
+            "title": "CreativeAssetUploadReferenceID",
             "maxLength": 100,
             "type": "string",
             "description": "Optional client-provided reference echoed from the upload request.",
@@ -44330,6 +44402,7 @@
         }
       },
       "ComponentsSchemaPostCreativesCallToActionDestinationsUrl": {
+        "title": "PostCreativesCallToActionDestinationsURL",
         "required": [
           "url",
           "type"
@@ -44362,6 +44435,7 @@
         }
       },
       "ComponentsSchemaPostCreativesDestinationsDestination": {
+        "title": "PostCreativesDestinationsDestination",
         "required": [
           "url",
           "type"
@@ -44394,6 +44468,7 @@
         }
       },
       "ComponentsSchemaPostCreativeAssetsImageCreativeAsset": {
+        "title": "PostCreativeAssetsImageCreativeAsset",
         "type": "object",
         "properties": {
           "media": {
@@ -44433,6 +44508,7 @@
         "description": "Use this object to associate a scheduled event with an image or video creative."
       },
       "ComponentsSchemaPostCreativeAssetsVideoCreativeAsset": {
+        "title": "PostCreativeAssetsVideoCreativeAsset",
         "type": "object",
         "properties": {
           "media": {
@@ -44480,6 +44556,7 @@
         "description": "A carousel creative element."
       },
       "ComponentsSchemaPostCreativesCallToActionDestinationsUrlPromotedPost": {
+        "title": "PostCreativesCallToActionDestinationsURLPromotedPost",
         "required": [
           "url",
           "type"
@@ -44512,6 +44589,7 @@
         }
       },
       "ComponentsSchemaPostCreativesCreative": {
+        "title": "PostCreativesCreative",
         "discriminator": {
           "propertyName": "type",
           "mapping": {
@@ -44523,6 +44601,7 @@
           }
         },
         "x-client-original-tagged-union": {
+          "title": "PostCreativesCreative",
           "oneOf": [
             {
               "$ref": "#/components/schemas/ComponentsSchemaPostCreativesImageCreative"
@@ -44595,6 +44674,7 @@
             "readOnly": true
           },
           "created_at": {
+            "title": "CreatedAt",
             "type": "string",
             "description": "When this entity was created ([ISO 8601](https://www.iso.org/iso-8601-date-and-time-format.html)).",
             "format": "date-time",
@@ -44637,6 +44717,7 @@
             "$ref": "#/components/schemas/ComponentsSchemaStructuredPostCreationJobStatus"
           },
           "created_at": {
+            "title": "CreatedAt",
             "type": "string",
             "description": "When this entity was created ([ISO 8601](https://www.iso.org/iso-8601-date-and-time-format.html)).",
             "format": "date-time",
@@ -45305,6 +45386,7 @@
         "additionalProperties": false
       },
       "ComponentsSchemaValidatedGeolocations": {
+        "title": "ValidatedGeolocations",
         "type": "object",
         "properties": {
           "geolocation": {
@@ -45380,6 +45462,7 @@
         "additionalProperties": false
       },
       "ComponentsSchemaValidatedKeyword": {
+        "title": "ValidatedKeyword",
         "type": "object",
         "properties": {
           "keyword": {
@@ -45516,6 +45599,7 @@
         "additionalProperties": false
       },
       "ComponentsSchemaAdBaseSkadnetworkMetadata": {
+        "title": "SkadnetworkMetadata",
         "type": "object",
         "properties": {
           "status": {
@@ -45604,6 +45688,7 @@
         }
       },
       "ComponentsSchemaAdCreateStandardShoppingCreative": {
+        "title": "ShoppingCreative",
         "type": [
           "object",
           "null"
@@ -49885,6 +49970,7 @@
         "description": "The promoted post type."
       },
       "ComponentsSchemaPostCreativesPromotedPostCreativeThumbnail": {
+        "title": "PostCreativeAssetsImageCreativeAsset",
         "type": [
           "object",
           "null"
@@ -53454,6 +53540,7 @@
         ]
       },
       "GetSkanAvailability200ResponseDataAdGroupQuota": {
+        "title": "SkadnetworkIDQuota",
         "type": [
           "object",
           "null"
@@ -54055,6 +54142,7 @@
             "$ref": "#/components/schemas/ComponentsSchemaProductReddit"
           },
           "created_at": {
+            "title": "CreatedAt",
             "type": "string",
             "description": "When this entity was created ([ISO 8601](https://www.iso.org/iso-8601-date-and-time-format.html)).",
             "format": "date-time",
@@ -54351,6 +54439,7 @@
                 }
               ]
             ],
+            "title": "ConversionMetricsArray",
             "type": "array",
             "items": {
               "$ref": "#/components/schemas/ComponentsSchemaConversionMetrics"
@@ -54377,6 +54466,7 @@
                 }
               ]
             ],
+            "title": "ConversionCustomEventsArray",
             "maxItems": 20,
             "type": "array",
             "items": {
@@ -55262,6 +55352,7 @@
             "$ref": "#/components/schemas/ComponentsSchemaStructuredPostCreationJobStatus"
           },
           "created_at": {
+            "title": "CreatedAt",
             "type": "string",
             "description": "When this entity was created ([ISO 8601](https://www.iso.org/iso-8601-date-and-time-format.html)).",
             "format": "date-time",
@@ -61382,6 +61473,7 @@
                 "$ref": "#/components/schemas/BusinessId2"
               },
               "created_at": {
+                "title": "CreatedAt",
                 "type": "string",
                 "description": "When this entity was created ([ISO 8601](https://www.iso.org/iso-8601-date-and-time-format.html)).",
                 "format": "date-time",
@@ -62430,6 +62522,7 @@
           "uniqueItems": true,
           "type": "array",
           "items": {
+            "title": "CreativeAssetUploadID",
             "maxLength": 128,
             "minLength": 8,
             "type": "string",
@@ -62579,23 +62672,27 @@
       "examples": [
         "1e200a0b-4e98-32cc-dd47-3006e4c85bb2"
       ],
+      "title": "BusinessID",
       "type": "string",
       "description": "The business ID.",
       "format": "uuid"
     },
     "Id": {
+      "title": "BusinessID",
       "type": "string",
       "description": "The business ID.",
       "format": "uuid",
       "readOnly": true
     },
     "BusinessId": {
+      "title": "BusinessID",
       "type": "string",
       "description": "The business ID.",
       "format": "uuid",
       "readOnly": true
     },
     "ComponentsSchemaCreatedAt": {
+      "title": "CreatedAt",
       "type": "string",
       "description": "When this entity was created ([ISO 8601](https://www.iso.org/iso-8601-date-and-time-format.html)).",
       "format": "date-time",
@@ -62841,6 +62938,7 @@
       "description": "The ad group\u0027s Pixel ID.\n\u003E **Important:** This field is required for all ad groups starting July 13th, 2026. Retrieve your Pixels with [\u0060List Pixels by Ad Account\u0060](https://ads-api.reddit.com/docs/v3/operations/List%20Pixels%20By%20Ad%20Account).\n"
     },
     "ComponentsSchemaShoppingTargeting": {
+      "title": "ShoppingTargeting",
       "type": "object",
       "properties": {
         "conversion_event_types": {
@@ -63048,6 +63146,7 @@
           "$ref": "#/components/schemas/ComponentsSchemaAdBaseConfiguredStatus"
         },
         "created_at": {
+          "title": "CreatedAt",
           "type": "string",
           "description": "When this entity was created ([ISO 8601](https://www.iso.org/iso-8601-date-and-time-format.html)).",
           "format": "date-time",
@@ -63151,6 +63250,7 @@
       "description": "HeroCard object used to generate an intro card for Shopping Ads."
     },
     "ComponentsSchemaShoppingCreative": {
+      "title": "ShoppingCreative",
       "type": "object",
       "properties": {
         "allow_comments": {
@@ -63795,6 +63895,7 @@
           }
         ]
       ],
+      "title": "ConversionMetricsArray",
       "type": "array",
       "items": {
         "$ref": "#/components/schemas/ComponentsSchemaConversionMetrics"
@@ -63821,6 +63922,7 @@
           }
         ]
       ],
+      "title": "ConversionCustomEventsArray",
       "maxItems": 20,
       "type": "array",
       "items": {
@@ -64028,6 +64130,7 @@
       "readOnly": true
     },
     "ComponentsSchemaSkadnetworkIdQuota": {
+      "title": "SkadnetworkIDQuota",
       "type": "object",
       "properties": {
         "available": {
@@ -64096,6 +64199,7 @@
       "description": "The attached Reddit Pixel IDs."
     },
     "ComponentsSchemaCreativeAssetUploadId": {
+      "title": "CreativeAssetUploadID",
       "maxLength": 128,
       "minLength": 8,
       "type": "string",
@@ -64656,6 +64760,7 @@
       "description": "A Call to Action asset to be saved in asset library."
     },
     "ComponentsSchemaCreativeAssetUploadReferenceId": {
+      "title": "CreativeAssetUploadReferenceID",
       "maxLength": 100,
       "type": "string",
       "description": "Optional client-provided reference echoed from the upload request.",
@@ -64663,6 +64768,7 @@
       "example": "sofa_123"
     },
     "ComponentsSchemaPostCreativesDestinationsCallToActionProperty": {
+      "title": "PostCreativesDestinationsCallToActionProperty",
       "type": "object",
       "properties": {
         "call_to_action": {
@@ -64931,7 +65037,7 @@
           "$ref": "#/components/schemas/ComponentsSchemaPostCreativesCallToActionDestinationsUrlPromotedPost"
         }
       },
-      "description": "A promoted community post creative. Enabling comments is unavailable for this creative type. **Voting and comments will also become disabled on the original post.** Profile posts can\u0027t be promoted with the API. Learn how to [promote a profile post](https://business.reddithelp.com/s/article/Promote-Your-Post#promote-a-profile-post).\n"
+      "description": "A promoted community post creative. Enabling comments is unavailable for this creative type. **Voting and comments are turned off only when the post is viewed through the ad. Promoting the post does not change voting or comments on the original organic post.** Profile posts can\u0027t be promoted with the API. Learn how to [promote a profile post](https://business.reddithelp.com/s/article/Promote-Your-Post#promote-a-post).\n"
     },
     "ComponentsSchemaPostCreativesPromotedPostCreative": {
       "title": "PromotedPostCreative",
@@ -65063,6 +65169,7 @@
       }
     },
     "ComponentsSchemaAdPatchShoppingCreative": {
+      "title": "ShoppingCreative",
       "type": [
         "object",
         "null"
@@ -65116,18 +65223,21 @@
       }
     },
     "ComponentsSchemaBusinessIdComposed": {
+      "title": "BusinessID",
       "type": "string",
       "description": "The business ID.",
       "format": "uuid",
       "readOnly": true
     },
     "ComponentsSchemaAdAccountBusinessId": {
+      "title": "BusinessID",
       "type": "string",
       "description": "The business ID.",
       "format": "uuid",
       "readOnly": true
     },
     "ComponentsSchemaProductCatalogBusinessId": {
+      "title": "BusinessID",
       "type": "string",
       "description": "The business ID.",
       "format": "uuid",
@@ -65201,6 +65311,7 @@
       "description": "The format of \u0060body\u0060. For a non-null \u0060body\u0060, an omitted or \u0060null\u0060 format defaults to \u0060PLAIN_TEXT\u0060. Responses use \u0060PLAIN_TEXT\u0060 for the stored post body."
     },
     "ComponentsSchemaAdUnspecifiedAllOf3ShoppingCreative": {
+      "title": "ShoppingCreative",
       "type": [
         "object",
         "null"
@@ -65383,6 +65494,7 @@
       "description": "Placeholder schema for path example refs"
     },
     "GetSkanAvailability200ResponseDataCampaignQuota": {
+      "title": "SkadnetworkIDQuota",
       "type": [
         "object",
         "null"
@@ -65430,6 +65542,7 @@
       }
     },
     "GetSkanAvailability200ResponseDataAdQuota": {
+      "title": "SkadnetworkIDQuota",
       "type": [
         "object",
         "null"
