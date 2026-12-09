@@ -51485,6 +51485,13 @@
             "type": "string",
             "description": "The product\u0027s name."
           },
+          "item_group_id": {
+            "examples": [
+              "SHIRT-123"
+            ],
+            "type": "string",
+            "description": "The case-sensitive product group ID from your catalog. Empty values are treated as omitted."
+          },
           "quantity": {
             "examples": [
               1

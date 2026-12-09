@@ -21,6 +21,8 @@ namespace Soenneker.Reddit.Ads.OpenApiClient.Models
             else if (parseNode.GetChildNode("category") is { } nullNodeCategory && nullNodeCategory.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Category = null;
             if (parseNode.GetChildNode("id") is null) { _explicitNullValueId = default!; _explicitNullProperties?.Remove("id"); }
             else if (parseNode.GetChildNode("id") is { } nullNodeId && nullNodeId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Id = null;
+            if (parseNode.GetChildNode("item_group_id") is null) { _explicitNullValueItemGroupId = default!; _explicitNullProperties?.Remove("item_group_id"); }
+            else if (parseNode.GetChildNode("item_group_id") is { } nullNodeItemGroupId && nullNodeItemGroupId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ItemGroupId = null;
             if (parseNode.GetChildNode("item_price") is null) { _explicitNullValueItemPrice = default!; _explicitNullProperties?.Remove("item_price"); }
             else if (parseNode.GetChildNode("item_price") is { } nullNodeItemPrice && nullNodeItemPrice.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ItemPrice = null;
             if (parseNode.GetChildNode("name") is null) { _explicitNullValueName = default!; _explicitNullProperties?.Remove("name"); }
@@ -48,6 +50,16 @@ namespace Soenneker.Reddit.Ads.OpenApiClient.Models
 #else
         public string Id { get => _explicitNullValueId; set { _explicitNullValueId = value; if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("id"); else _explicitNullProperties?.Remove("id"); } }
         private string _explicitNullValueId = default!;
+#endif
+        /// <summary>The case-sensitive product group ID from your catalog. Empty values are treated as omitted.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? ItemGroupId { get => _explicitNullValueItemGroupId; set { _explicitNullValueItemGroupId = value; if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("item_group_id"); else _explicitNullProperties?.Remove("item_group_id"); } }
+        private string? _explicitNullValueItemGroupId = default!;
+#nullable restore
+#else
+        public string ItemGroupId { get => _explicitNullValueItemGroupId; set { _explicitNullValueItemGroupId = value; if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("item_group_id"); else _explicitNullProperties?.Remove("item_group_id"); } }
+        private string _explicitNullValueItemGroupId = default!;
 #endif
         /// <summary>The unit price.</summary>
         public double? ItemPrice { get => _explicitNullValueItemPrice; set { _explicitNullValueItemPrice = value; if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("item_price"); else _explicitNullProperties?.Remove("item_price"); } }
@@ -81,10 +93,11 @@ namespace Soenneker.Reddit.Ads.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(5)
+            return new Dictionary<string, Action<IParseNode>>(6)
             {
                 { "category", n => { Category = n.GetStringValue(); } },
                 { "id", n => { Id = n.GetStringValue(); } },
+                { "item_group_id", n => { ItemGroupId = n.GetStringValue(); } },
                 { "item_price", n => { ItemPrice = n.GetDoubleValue(); } },
                 { "name", n => { Name = n.GetStringValue(); } },
                 { "quantity", n => { Quantity = n.GetIntValue(); } },
@@ -99,6 +112,7 @@ namespace Soenneker.Reddit.Ads.OpenApiClient.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("category", Category);
             writer.WriteStringValue("id", Id);
+            writer.WriteStringValue("item_group_id", ItemGroupId);
             writer.WriteDoubleValue("item_price", ItemPrice);
             writer.WriteStringValue("name", Name);
             writer.WriteIntValue("quantity", Quantity);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
