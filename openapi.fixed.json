@@ -6963,7 +6963,7 @@
                 "type": "object",
                 "properties": {
                   "data": {
-                    "$ref": "#/components/schemas/ComponentsSchemaPost"
+                    "$ref": "#/components/schemas/ComponentsSchemaPostCreation"
                   }
                 },
                 "additionalProperties": false
@@ -23937,9 +23937,6 @@
         "type": "string",
         "description": "How you would like your metrics broken down.",
         "example": "CAMPAIGN_ID",
-        "x-enumDescriptions": {
-          "HOUR": "For ranges longer than 7 days, this breakdown returns \u0060400 Bad Request\u0060 starting December 8, 2026."
-        },
         "x-ms-enum": {
           "name": "ComponentsEnumsReportBreakdown",
           "modelAsString": false,
@@ -24038,24 +24035,6 @@
           "AD_UPDATE_TIME",
           "ADGROUP_CREATE_TIME",
           "ADGROUP_UPDATE_TIME",
-          "APP_INSTALL_ADD_PAYMENT_INFO_COUNT",
-          "APP_INSTALL_ADD_PAYMENT_INFO_CVR",
-          "APP_INSTALL_ADD_PAYMENT_INFO_ECPA",
-          "APP_INSTALL_ADD_TO_CART_COUNT",
-          "APP_INSTALL_ADD_TO_CART_CVR",
-          "APP_INSTALL_ADD_TO_CART_ECPA",
-          "APP_INSTALL_APP_LAUNCH_COUNT",
-          "APP_INSTALL_APP_LAUNCH_CVR",
-          "APP_INSTALL_APP_LAUNCH_ECPA",
-          "APP_INSTALL_COMPLETED_TUTORIAL_COUNT",
-          "APP_INSTALL_COMPLETED_TUTORIAL_CVR",
-          "APP_INSTALL_COMPLETED_TUTORIAL_ECPA",
-          "APP_INSTALL_INSTALL_COUNT",
-          "APP_INSTALL_INSTALL_CVR",
-          "APP_INSTALL_INSTALL_ECPA",
-          "APP_INSTALL_LEVEL_ACHIEVED_COUNT",
-          "APP_INSTALL_LEVEL_ACHIEVED_CVR",
-          "APP_INSTALL_LEVEL_ACHIEVED_ECPA",
           "APP_INSTALL_MMP_AD_CLICK_COUNT",
           "APP_INSTALL_MMP_AD_CLICK_CVR",
           "APP_INSTALL_MMP_AD_CLICK_ECPA",
@@ -24134,17 +24113,6 @@
           "APP_INSTALL_MMP_VIEW_CONTENT_COUNT",
           "APP_INSTALL_MMP_VIEW_CONTENT_CVR",
           "APP_INSTALL_MMP_VIEW_CONTENT_ECPA",
-          "APP_INSTALL_PURCHASE_COUNT",
-          "APP_INSTALL_PURCHASE_CVR",
-          "APP_INSTALL_PURCHASE_ECPA",
-          "APP_INSTALL_REVENUE",
-          "APP_INSTALL_ROAS_DOUBLE",
-          "APP_INSTALL_SEARCH_COUNT",
-          "APP_INSTALL_SEARCH_CVR",
-          "APP_INSTALL_SEARCH_ECPA",
-          "APP_INSTALL_SIGN_UP_COUNT",
-          "APP_INSTALL_SIGN_UP_CVR",
-          "APP_INSTALL_SIGN_UP_ECPA",
           "APP_INSTALL_SKAN_AD_CLICK_COUNT",
           "APP_INSTALL_SKAN_AD_CLICK_CVR",
           "APP_INSTALL_SKAN_AD_CLICK_ECPA",
@@ -24224,13 +24192,6 @@
           "APP_INSTALL_SKAN_VIEW_CONTENT_COUNT",
           "APP_INSTALL_SKAN_VIEW_CONTENT_CVR",
           "APP_INSTALL_SKAN_VIEW_CONTENT_ECPA",
-          "APP_INSTALL_SPEND_CREDITS_COUNT",
-          "APP_INSTALL_SPEND_CREDITS_CVR",
-          "APP_INSTALL_SPEND_CREDITS_ECPA",
-          "APP_INSTALL_TOTAL_CONVERSIONS",
-          "APP_INSTALL_VIEW_CONTENT_COUNT",
-          "APP_INSTALL_VIEW_CONTENT_CVR",
-          "APP_INSTALL_VIEW_CONTENT_ECPA",
           "BID_STRATEGY",
           "CAMPAIGN_CREATE_TIME",
           "CAMPAIGN_ID",
@@ -24249,152 +24210,6 @@
           "CONVERSION_ADD_TO_WISHLIST_TOTAL_ITEMS",
           "CONVERSION_ADD_TO_WISHLIST_TOTAL_VALUE",
           "CONVERSION_ADD_TO_WISHLIST_VIEWS",
-          "CONVERSION_CUSTOM_AVG_VALUE",
-          "CONVERSION_CUSTOM_CLICKS",
-          "CONVERSION_CUSTOM_ECPA",
-          "CONVERSION_CUSTOM_EVENT_10_AVG_VALUE",
-          "CONVERSION_CUSTOM_EVENT_10_CLICKS",
-          "CONVERSION_CUSTOM_EVENT_10_ECPA",
-          "CONVERSION_CUSTOM_EVENT_10_ROAS",
-          "CONVERSION_CUSTOM_EVENT_10_TOTAL_ITEMS",
-          "CONVERSION_CUSTOM_EVENT_10_TOTAL_VALUE",
-          "CONVERSION_CUSTOM_EVENT_10_VIEWS",
-          "CONVERSION_CUSTOM_EVENT_11_AVG_VALUE",
-          "CONVERSION_CUSTOM_EVENT_11_CLICKS",
-          "CONVERSION_CUSTOM_EVENT_11_ECPA",
-          "CONVERSION_CUSTOM_EVENT_11_ROAS",
-          "CONVERSION_CUSTOM_EVENT_11_TOTAL_ITEMS",
-          "CONVERSION_CUSTOM_EVENT_11_TOTAL_VALUE",
-          "CONVERSION_CUSTOM_EVENT_11_VIEWS",
-          "CONVERSION_CUSTOM_EVENT_12_AVG_VALUE",
-          "CONVERSION_CUSTOM_EVENT_12_CLICKS",
-          "CONVERSION_CUSTOM_EVENT_12_ECPA",
-          "CONVERSION_CUSTOM_EVENT_12_ROAS",
-          "CONVERSION_CUSTOM_EVENT_12_TOTAL_ITEMS",
-          "CONVERSION_CUSTOM_EVENT_12_TOTAL_VALUE",
-          "CONVERSION_CUSTOM_EVENT_12_VIEWS",
-          "CONVERSION_CUSTOM_EVENT_13_AVG_VALUE",
-          "CONVERSION_CUSTOM_EVENT_13_CLICKS",
-          "CONVERSION_CUSTOM_EVENT_13_ECPA",
-          "CONVERSION_CUSTOM_EVENT_13_ROAS",
-          "CONVERSION_CUSTOM_EVENT_13_TOTAL_ITEMS",
-          "CONVERSION_CUSTOM_EVENT_13_TOTAL_VALUE",
-          "CONVERSION_CUSTOM_EVENT_13_VIEWS",
-          "CONVERSION_CUSTOM_EVENT_14_AVG_VALUE",
-          "CONVERSION_CUSTOM_EVENT_14_CLICKS",
-          "CONVERSION_CUSTOM_EVENT_14_ECPA",
-          "CONVERSION_CUSTOM_EVENT_14_ROAS",
-          "CONVERSION_CUSTOM_EVENT_14_TOTAL_ITEMS",
-          "CONVERSION_CUSTOM_EVENT_14_TOTAL_VALUE",
-          "CONVERSION_CUSTOM_EVENT_14_VIEWS",
-          "CONVERSION_CUSTOM_EVENT_15_AVG_VALUE",
-          "CONVERSION_CUSTOM_EVENT_15_CLICKS",
-          "CONVERSION_CUSTOM_EVENT_15_ECPA",
-          "CONVERSION_CUSTOM_EVENT_15_ROAS",
-          "CONVERSION_CUSTOM_EVENT_15_TOTAL_ITEMS",
-          "CONVERSION_CUSTOM_EVENT_15_TOTAL_VALUE",
-          "CONVERSION_CUSTOM_EVENT_15_VIEWS",
-          "CONVERSION_CUSTOM_EVENT_16_AVG_VALUE",
-          "CONVERSION_CUSTOM_EVENT_16_CLICKS",
-          "CONVERSION_CUSTOM_EVENT_16_ECPA",
-          "CONVERSION_CUSTOM_EVENT_16_ROAS",
-          "CONVERSION_CUSTOM_EVENT_16_TOTAL_ITEMS",
-          "CONVERSION_CUSTOM_EVENT_16_TOTAL_VALUE",
-          "CONVERSION_CUSTOM_EVENT_16_VIEWS",
-          "CONVERSION_CUSTOM_EVENT_17_AVG_VALUE",
-          "CONVERSION_CUSTOM_EVENT_17_CLICKS",
-          "CONVERSION_CUSTOM_EVENT_17_ECPA",
-          "CONVERSION_CUSTOM_EVENT_17_ROAS",
-          "CONVERSION_CUSTOM_EVENT_17_TOTAL_ITEMS",
-          "CONVERSION_CUSTOM_EVENT_17_TOTAL_VALUE",
-          "CONVERSION_CUSTOM_EVENT_17_VIEWS",
-          "CONVERSION_CUSTOM_EVENT_18_AVG_VALUE",
-          "CONVERSION_CUSTOM_EVENT_18_CLICKS",
-          "CONVERSION_CUSTOM_EVENT_18_ECPA",
-          "CONVERSION_CUSTOM_EVENT_18_ROAS",
-          "CONVERSION_CUSTOM_EVENT_18_TOTAL_ITEMS",
-          "CONVERSION_CUSTOM_EVENT_18_TOTAL_VALUE",
-          "CONVERSION_CUSTOM_EVENT_18_VIEWS",
-          "CONVERSION_CUSTOM_EVENT_19_AVG_VALUE",
-          "CONVERSION_CUSTOM_EVENT_19_CLICKS",
-          "CONVERSION_CUSTOM_EVENT_19_ECPA",
-          "CONVERSION_CUSTOM_EVENT_19_ROAS",
-          "CONVERSION_CUSTOM_EVENT_19_TOTAL_ITEMS",
-          "CONVERSION_CUSTOM_EVENT_19_TOTAL_VALUE",
-          "CONVERSION_CUSTOM_EVENT_19_VIEWS",
-          "CONVERSION_CUSTOM_EVENT_1_AVG_VALUE",
-          "CONVERSION_CUSTOM_EVENT_1_CLICKS",
-          "CONVERSION_CUSTOM_EVENT_1_ECPA",
-          "CONVERSION_CUSTOM_EVENT_1_ROAS",
-          "CONVERSION_CUSTOM_EVENT_1_TOTAL_ITEMS",
-          "CONVERSION_CUSTOM_EVENT_1_TOTAL_VALUE",
-          "CONVERSION_CUSTOM_EVENT_1_VIEWS",
-          "CONVERSION_CUSTOM_EVENT_20_AVG_VALUE",
-          "CONVERSION_CUSTOM_EVENT_20_CLICKS",
-          "CONVERSION_CUSTOM_EVENT_20_ECPA",
-          "CONVERSION_CUSTOM_EVENT_20_ROAS",
-          "CONVERSION_CUSTOM_EVENT_20_TOTAL_ITEMS",
-          "CONVERSION_CUSTOM_EVENT_20_TOTAL_VALUE",
-          "CONVERSION_CUSTOM_EVENT_20_VIEWS",
-          "CONVERSION_CUSTOM_EVENT_2_AVG_VALUE",
-          "CONVERSION_CUSTOM_EVENT_2_CLICKS",
-          "CONVERSION_CUSTOM_EVENT_2_ECPA",
-          "CONVERSION_CUSTOM_EVENT_2_ROAS",
-          "CONVERSION_CUSTOM_EVENT_2_TOTAL_ITEMS",
-          "CONVERSION_CUSTOM_EVENT_2_TOTAL_VALUE",
-          "CONVERSION_CUSTOM_EVENT_2_VIEWS",
-          "CONVERSION_CUSTOM_EVENT_3_AVG_VALUE",
-          "CONVERSION_CUSTOM_EVENT_3_CLICKS",
-          "CONVERSION_CUSTOM_EVENT_3_ECPA",
-          "CONVERSION_CUSTOM_EVENT_3_ROAS",
-          "CONVERSION_CUSTOM_EVENT_3_TOTAL_ITEMS",
-          "CONVERSION_CUSTOM_EVENT_3_TOTAL_VALUE",
-          "CONVERSION_CUSTOM_EVENT_3_VIEWS",
-          "CONVERSION_CUSTOM_EVENT_4_AVG_VALUE",
-          "CONVERSION_CUSTOM_EVENT_4_CLICKS",
-          "CONVERSION_CUSTOM_EVENT_4_ECPA",
-          "CONVERSION_CUSTOM_EVENT_4_ROAS",
-          "CONVERSION_CUSTOM_EVENT_4_TOTAL_ITEMS",
-          "CONVERSION_CUSTOM_EVENT_4_TOTAL_VALUE",
-          "CONVERSION_CUSTOM_EVENT_4_VIEWS",
-          "CONVERSION_CUSTOM_EVENT_5_AVG_VALUE",
-          "CONVERSION_CUSTOM_EVENT_5_CLICKS",
-          "CONVERSION_CUSTOM_EVENT_5_ECPA",
-          "CONVERSION_CUSTOM_EVENT_5_ROAS",
-          "CONVERSION_CUSTOM_EVENT_5_TOTAL_ITEMS",
-          "CONVERSION_CUSTOM_EVENT_5_TOTAL_VALUE",
-          "CONVERSION_CUSTOM_EVENT_5_VIEWS",
-          "CONVERSION_CUSTOM_EVENT_6_AVG_VALUE",
-          "CONVERSION_CUSTOM_EVENT_6_CLICKS",
-          "CONVERSION_CUSTOM_EVENT_6_ECPA",
-          "CONVERSION_CUSTOM_EVENT_6_ROAS",
-          "CONVERSION_CUSTOM_EVENT_6_TOTAL_ITEMS",
-          "CONVERSION_CUSTOM_EVENT_6_TOTAL_VALUE",
-          "CONVERSION_CUSTOM_EVENT_6_VIEWS",
-          "CONVERSION_CUSTOM_EVENT_7_AVG_VALUE",
-          "CONVERSION_CUSTOM_EVENT_7_CLICKS",
-          "CONVERSION_CUSTOM_EVENT_7_ECPA",
-          "CONVERSION_CUSTOM_EVENT_7_ROAS",
-          "CONVERSION_CUSTOM_EVENT_7_TOTAL_ITEMS",
-          "CONVERSION_CUSTOM_EVENT_7_TOTAL_VALUE",
-          "CONVERSION_CUSTOM_EVENT_7_VIEWS",
-          "CONVERSION_CUSTOM_EVENT_8_AVG_VALUE",
-          "CONVERSION_CUSTOM_EVENT_8_CLICKS",
-          "CONVERSION_CUSTOM_EVENT_8_ECPA",
-          "CONVERSION_CUSTOM_EVENT_8_ROAS",
-          "CONVERSION_CUSTOM_EVENT_8_TOTAL_ITEMS",
-          "CONVERSION_CUSTOM_EVENT_8_TOTAL_VALUE",
-          "CONVERSION_CUSTOM_EVENT_8_VIEWS",
-          "CONVERSION_CUSTOM_EVENT_9_AVG_VALUE",
-          "CONVERSION_CUSTOM_EVENT_9_CLICKS",
-          "CONVERSION_CUSTOM_EVENT_9_ECPA",
-          "CONVERSION_CUSTOM_EVENT_9_ROAS",
-          "CONVERSION_CUSTOM_EVENT_9_TOTAL_ITEMS",
-          "CONVERSION_CUSTOM_EVENT_9_TOTAL_VALUE",
-          "CONVERSION_CUSTOM_EVENT_9_VIEWS",
-          "CONVERSION_CUSTOM_TOTAL_ITEMS",
-          "CONVERSION_CUSTOM_TOTAL_VALUE",
-          "CONVERSION_CUSTOM_VIEWS",
           "CONVERSION_LEAD_AVG_VALUE",
           "CONVERSION_LEAD_CLICKS",
           "CONVERSION_LEAD_ECPA",
@@ -24478,7 +24293,7 @@
           "VIEW_ATTRIBUTION_WINDOW"
         ],
         "type": "string",
-        "description": "A field that you want returned in your metrics. \n\n\u003E **Important:** Slot-based custom conversion event fields matching \u0060CONVERSION_CUSTOM_EVENT_1_*\u0060 through \u0060CONVERSION_CUSTOM_EVENT_20_*\u0060 are **legacy fields**. Use\n\u0060conversion_custom_events\u0060 to request custom conversion events by name going forward.\n",
+        "description": "A field to return in the report metrics. Use \u0060conversion_custom_events\u0060 to request\ncustom conversion events by name.\n",
         "example": "CPC",
         "x-enumDescriptions": {
           "CLICK_ATTRIBUTION_WINDOW": "Legacy field.",
@@ -24524,78 +24339,6 @@
             {
               "value": "ADGROUP_UPDATE_TIME",
               "name": "AdgroupUpdateTime"
-            },
-            {
-              "value": "APP_INSTALL_ADD_PAYMENT_INFO_COUNT",
-              "name": "AppInstallAddPaymentInfoCount"
-            },
-            {
-              "value": "APP_INSTALL_ADD_PAYMENT_INFO_CVR",
-              "name": "AppInstallAddPaymentInfoCvr"
-            },
-            {
-              "value": "APP_INSTALL_ADD_PAYMENT_INFO_ECPA",
-              "name": "AppInstallAddPaymentInfoEcpa"
-            },
-            {
-              "value": "APP_INSTALL_ADD_TO_CART_COUNT",
-              "name": "AppInstallAddToCartCount"
-            },
-            {
-              "value": "APP_INSTALL_ADD_TO_CART_CVR",
-              "name": "AppInstallAddToCartCvr"
-            },
-            {
-              "value": "APP_INSTALL_ADD_TO_CART_ECPA",
-              "name": "AppInstallAddToCartEcpa"
-            },
-            {
-              "value": "APP_INSTALL_APP_LAUNCH_COUNT",
-              "name": "AppInstallAppLaunchCount"
-            },
-            {
-              "value": "APP_INSTALL_APP_LAUNCH_CVR",
-              "name": "AppInstallAppLaunchCvr"
-            },
-            {
-              "value": "APP_INSTALL_APP_LAUNCH_ECPA",
-              "name": "AppInstallAppLaunchEcpa"
-            },
-            {
-              "value": "APP_INSTALL_COMPLETED_TUTORIAL_COUNT",
-              "name": "AppInstallCompletedTutorialCount"
-            },
-            {
-              "value": "APP_INSTALL_COMPLETED_TUTORIAL_CVR",
-              "name": "AppInstallCompletedTutorialCvr"
-            },
-            {
-              "value": "APP_INSTALL_COMPLETED_TUTORIAL_ECPA",
-              "name": "AppInstallCompletedTutorialEcpa"
-            },
-            {
-              "value": "APP_INSTALL_INSTALL_COUNT",
-              "name": "AppInstallInstallCount"
-            },
-            {
-              "value": "APP_INSTALL_INSTALL_CVR",
-              "name": "AppInstallInstallCvr"
-            },
-            {
-              "value": "APP_INSTALL_INSTALL_ECPA",
-              "name": "AppInstallInstallEcpa"
-            },
-            {
-              "value": "APP_INSTALL_LEVEL_ACHIEVED_COUNT",
-              "name": "AppInstallLevelAchievedCount"
-            },
-            {
-              "value": "APP_INSTALL_LEVEL_ACHIEVED_CVR",
-              "name": "AppInstallLevelAchievedCvr"
-            },
-            {
-              "value": "APP_INSTALL_LEVEL_ACHIEVED_ECPA",
-              "name": "AppInstallLevelAchievedEcpa"
             },
             {
               "value": "APP_INSTALL_MMP_AD_CLICK_COUNT",
@@ -24908,50 +24651,6 @@
             {
               "value": "APP_INSTALL_MMP_VIEW_CONTENT_ECPA",
               "name": "AppInstallMmpViewContentEcpa"
-            },
-            {
-              "value": "APP_INSTALL_PURCHASE_COUNT",
-              "name": "AppInstallPurchaseCount"
-            },
-            {
-              "value": "APP_INSTALL_PURCHASE_CVR",
-              "name": "AppInstallPurchaseCvr"
-            },
-            {
-              "value": "APP_INSTALL_PURCHASE_ECPA",
-              "name": "AppInstallPurchaseEcpa"
-            },
-            {
-              "value": "APP_INSTALL_REVENUE",
-              "name": "AppInstallRevenue"
-            },
-            {
-              "value": "APP_INSTALL_ROAS_DOUBLE",
-              "name": "AppInstallRoasDouble"
-            },
-            {
-              "value": "APP_INSTALL_SEARCH_COUNT",
-              "name": "AppInstallSearchCount"
-            },
-            {
-              "value": "APP_INSTALL_SEARCH_CVR",
-              "name": "AppInstallSearchCvr"
-            },
-            {
-              "value": "APP_INSTALL_SEARCH_ECPA",
-              "name": "AppInstallSearchEcpa"
-            },
-            {
-              "value": "APP_INSTALL_SIGN_UP_COUNT",
-              "name": "AppInstallSignUpCount"
-            },
-            {
-              "value": "APP_INSTALL_SIGN_UP_CVR",
-              "name": "AppInstallSignUpCvr"
-            },
-            {
-              "value": "APP_INSTALL_SIGN_UP_ECPA",
-              "name": "AppInstallSignUpEcpa"
             },
             {
               "value": "APP_INSTALL_SKAN_AD_CLICK_COUNT",
@@ -25270,34 +24969,6 @@
               "name": "AppInstallSkanViewContentEcpa"
             },
             {
-              "value": "APP_INSTALL_SPEND_CREDITS_COUNT",
-              "name": "AppInstallSpendCreditsCount"
-            },
-            {
-              "value": "APP_INSTALL_SPEND_CREDITS_CVR",
-              "name": "AppInstallSpendCreditsCvr"
-            },
-            {
-              "value": "APP_INSTALL_SPEND_CREDITS_ECPA",
-              "name": "AppInstallSpendCreditsEcpa"
-            },
-            {
-              "value": "APP_INSTALL_TOTAL_CONVERSIONS",
-              "name": "AppInstallTotalConversions"
-            },
-            {
-              "value": "APP_INSTALL_VIEW_CONTENT_COUNT",
-              "name": "AppInstallViewContentCount"
-            },
-            {
-              "value": "APP_INSTALL_VIEW_CONTENT_CVR",
-              "name": "AppInstallViewContentCvr"
-            },
-            {
-              "value": "APP_INSTALL_VIEW_CONTENT_ECPA",
-              "name": "AppInstallViewContentEcpa"
-            },
-            {
               "value": "BID_STRATEGY",
               "name": "BidStrategy"
             },
@@ -25368,590 +25039,6 @@
             {
               "value": "CONVERSION_ADD_TO_WISHLIST_VIEWS",
               "name": "ConversionAddToWishlistViews"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_AVG_VALUE",
-              "name": "ConversionCustomAvgValue"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_CLICKS",
-              "name": "ConversionCustomClicks"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_ECPA",
-              "name": "ConversionCustomEcpa"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_10_AVG_VALUE",
-              "name": "ConversionCustomEvent10AvgValue"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_10_CLICKS",
-              "name": "ConversionCustomEvent10Clicks"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_10_ECPA",
-              "name": "ConversionCustomEvent10Ecpa"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_10_ROAS",
-              "name": "ConversionCustomEvent10Roas"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_10_TOTAL_ITEMS",
-              "name": "ConversionCustomEvent10TotalItems"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_10_TOTAL_VALUE",
-              "name": "ConversionCustomEvent10TotalValue"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_10_VIEWS",
-              "name": "ConversionCustomEvent10Views"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_11_AVG_VALUE",
-              "name": "ConversionCustomEvent11AvgValue"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_11_CLICKS",
-              "name": "ConversionCustomEvent11Clicks"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_11_ECPA",
-              "name": "ConversionCustomEvent11Ecpa"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_11_ROAS",
-              "name": "ConversionCustomEvent11Roas"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_11_TOTAL_ITEMS",
-              "name": "ConversionCustomEvent11TotalItems"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_11_TOTAL_VALUE",
-              "name": "ConversionCustomEvent11TotalValue"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_11_VIEWS",
-              "name": "ConversionCustomEvent11Views"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_12_AVG_VALUE",
-              "name": "ConversionCustomEvent12AvgValue"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_12_CLICKS",
-              "name": "ConversionCustomEvent12Clicks"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_12_ECPA",
-              "name": "ConversionCustomEvent12Ecpa"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_12_ROAS",
-              "name": "ConversionCustomEvent12Roas"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_12_TOTAL_ITEMS",
-              "name": "ConversionCustomEvent12TotalItems"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_12_TOTAL_VALUE",
-              "name": "ConversionCustomEvent12TotalValue"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_12_VIEWS",
-              "name": "ConversionCustomEvent12Views"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_13_AVG_VALUE",
-              "name": "ConversionCustomEvent13AvgValue"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_13_CLICKS",
-              "name": "ConversionCustomEvent13Clicks"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_13_ECPA",
-              "name": "ConversionCustomEvent13Ecpa"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_13_ROAS",
-              "name": "ConversionCustomEvent13Roas"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_13_TOTAL_ITEMS",
-              "name": "ConversionCustomEvent13TotalItems"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_13_TOTAL_VALUE",
-              "name": "ConversionCustomEvent13TotalValue"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_13_VIEWS",
-              "name": "ConversionCustomEvent13Views"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_14_AVG_VALUE",
-              "name": "ConversionCustomEvent14AvgValue"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_14_CLICKS",
-              "name": "ConversionCustomEvent14Clicks"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_14_ECPA",
-              "name": "ConversionCustomEvent14Ecpa"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_14_ROAS",
-              "name": "ConversionCustomEvent14Roas"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_14_TOTAL_ITEMS",
-              "name": "ConversionCustomEvent14TotalItems"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_14_TOTAL_VALUE",
-              "name": "ConversionCustomEvent14TotalValue"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_14_VIEWS",
-              "name": "ConversionCustomEvent14Views"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_15_AVG_VALUE",
-              "name": "ConversionCustomEvent15AvgValue"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_15_CLICKS",
-              "name": "ConversionCustomEvent15Clicks"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_15_ECPA",
-              "name": "ConversionCustomEvent15Ecpa"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_15_ROAS",
-              "name": "ConversionCustomEvent15Roas"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_15_TOTAL_ITEMS",
-              "name": "ConversionCustomEvent15TotalItems"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_15_TOTAL_VALUE",
-              "name": "ConversionCustomEvent15TotalValue"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_15_VIEWS",
-              "name": "ConversionCustomEvent15Views"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_16_AVG_VALUE",
-              "name": "ConversionCustomEvent16AvgValue"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_16_CLICKS",
-              "name": "ConversionCustomEvent16Clicks"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_16_ECPA",
-              "name": "ConversionCustomEvent16Ecpa"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_16_ROAS",
-              "name": "ConversionCustomEvent16Roas"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_16_TOTAL_ITEMS",
-              "name": "ConversionCustomEvent16TotalItems"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_16_TOTAL_VALUE",
-              "name": "ConversionCustomEvent16TotalValue"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_16_VIEWS",
-              "name": "ConversionCustomEvent16Views"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_17_AVG_VALUE",
-              "name": "ConversionCustomEvent17AvgValue"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_17_CLICKS",
-              "name": "ConversionCustomEvent17Clicks"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_17_ECPA",
-              "name": "ConversionCustomEvent17Ecpa"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_17_ROAS",
-              "name": "ConversionCustomEvent17Roas"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_17_TOTAL_ITEMS",
-              "name": "ConversionCustomEvent17TotalItems"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_17_TOTAL_VALUE",
-              "name": "ConversionCustomEvent17TotalValue"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_17_VIEWS",
-              "name": "ConversionCustomEvent17Views"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_18_AVG_VALUE",
-              "name": "ConversionCustomEvent18AvgValue"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_18_CLICKS",
-              "name": "ConversionCustomEvent18Clicks"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_18_ECPA",
-              "name": "ConversionCustomEvent18Ecpa"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_18_ROAS",
-              "name": "ConversionCustomEvent18Roas"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_18_TOTAL_ITEMS",
-              "name": "ConversionCustomEvent18TotalItems"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_18_TOTAL_VALUE",
-              "name": "ConversionCustomEvent18TotalValue"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_18_VIEWS",
-              "name": "ConversionCustomEvent18Views"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_19_AVG_VALUE",
-              "name": "ConversionCustomEvent19AvgValue"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_19_CLICKS",
-              "name": "ConversionCustomEvent19Clicks"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_19_ECPA",
-              "name": "ConversionCustomEvent19Ecpa"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_19_ROAS",
-              "name": "ConversionCustomEvent19Roas"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_19_TOTAL_ITEMS",
-              "name": "ConversionCustomEvent19TotalItems"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_19_TOTAL_VALUE",
-              "name": "ConversionCustomEvent19TotalValue"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_19_VIEWS",
-              "name": "ConversionCustomEvent19Views"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_1_AVG_VALUE",
-              "name": "ConversionCustomEvent1AvgValue"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_1_CLICKS",
-              "name": "ConversionCustomEvent1Clicks"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_1_ECPA",
-              "name": "ConversionCustomEvent1Ecpa"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_1_ROAS",
-              "name": "ConversionCustomEvent1Roas"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_1_TOTAL_ITEMS",
-              "name": "ConversionCustomEvent1TotalItems"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_1_TOTAL_VALUE",
-              "name": "ConversionCustomEvent1TotalValue"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_1_VIEWS",
-              "name": "ConversionCustomEvent1Views"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_20_AVG_VALUE",
-              "name": "ConversionCustomEvent20AvgValue"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_20_CLICKS",
-              "name": "ConversionCustomEvent20Clicks"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_20_ECPA",
-              "name": "ConversionCustomEvent20Ecpa"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_20_ROAS",
-              "name": "ConversionCustomEvent20Roas"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_20_TOTAL_ITEMS",
-              "name": "ConversionCustomEvent20TotalItems"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_20_TOTAL_VALUE",
-              "name": "ConversionCustomEvent20TotalValue"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_20_VIEWS",
-              "name": "ConversionCustomEvent20Views"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_2_AVG_VALUE",
-              "name": "ConversionCustomEvent2AvgValue"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_2_CLICKS",
-              "name": "ConversionCustomEvent2Clicks"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_2_ECPA",
-              "name": "ConversionCustomEvent2Ecpa"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_2_ROAS",
-              "name": "ConversionCustomEvent2Roas"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_2_TOTAL_ITEMS",
-              "name": "ConversionCustomEvent2TotalItems"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_2_TOTAL_VALUE",
-              "name": "ConversionCustomEvent2TotalValue"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_2_VIEWS",
-              "name": "ConversionCustomEvent2Views"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_3_AVG_VALUE",
-              "name": "ConversionCustomEvent3AvgValue"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_3_CLICKS",
-              "name": "ConversionCustomEvent3Clicks"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_3_ECPA",
-              "name": "ConversionCustomEvent3Ecpa"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_3_ROAS",
-              "name": "ConversionCustomEvent3Roas"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_3_TOTAL_ITEMS",
-              "name": "ConversionCustomEvent3TotalItems"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_3_TOTAL_VALUE",
-              "name": "ConversionCustomEvent3TotalValue"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_3_VIEWS",
-              "name": "ConversionCustomEvent3Views"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_4_AVG_VALUE",
-              "name": "ConversionCustomEvent4AvgValue"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_4_CLICKS",
-              "name": "ConversionCustomEvent4Clicks"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_4_ECPA",
-              "name": "ConversionCustomEvent4Ecpa"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_4_ROAS",
-              "name": "ConversionCustomEvent4Roas"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_4_TOTAL_ITEMS",
-              "name": "ConversionCustomEvent4TotalItems"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_4_TOTAL_VALUE",
-              "name": "ConversionCustomEvent4TotalValue"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_4_VIEWS",
-              "name": "ConversionCustomEvent4Views"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_5_AVG_VALUE",
-              "name": "ConversionCustomEvent5AvgValue"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_5_CLICKS",
-              "name": "ConversionCustomEvent5Clicks"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_5_ECPA",
-              "name": "ConversionCustomEvent5Ecpa"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_5_ROAS",
-              "name": "ConversionCustomEvent5Roas"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_5_TOTAL_ITEMS",
-              "name": "ConversionCustomEvent5TotalItems"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_5_TOTAL_VALUE",
-              "name": "ConversionCustomEvent5TotalValue"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_5_VIEWS",
-              "name": "ConversionCustomEvent5Views"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_6_AVG_VALUE",
-              "name": "ConversionCustomEvent6AvgValue"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_6_CLICKS",
-              "name": "ConversionCustomEvent6Clicks"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_6_ECPA",
-              "name": "ConversionCustomEvent6Ecpa"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_6_ROAS",
-              "name": "ConversionCustomEvent6Roas"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_6_TOTAL_ITEMS",
-              "name": "ConversionCustomEvent6TotalItems"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_6_TOTAL_VALUE",
-              "name": "ConversionCustomEvent6TotalValue"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_6_VIEWS",
-              "name": "ConversionCustomEvent6Views"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_7_AVG_VALUE",
-              "name": "ConversionCustomEvent7AvgValue"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_7_CLICKS",
-              "name": "ConversionCustomEvent7Clicks"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_7_ECPA",
-              "name": "ConversionCustomEvent7Ecpa"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_7_ROAS",
-              "name": "ConversionCustomEvent7Roas"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_7_TOTAL_ITEMS",
-              "name": "ConversionCustomEvent7TotalItems"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_7_TOTAL_VALUE",
-              "name": "ConversionCustomEvent7TotalValue"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_7_VIEWS",
-              "name": "ConversionCustomEvent7Views"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_8_AVG_VALUE",
-              "name": "ConversionCustomEvent8AvgValue"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_8_CLICKS",
-              "name": "ConversionCustomEvent8Clicks"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_8_ECPA",
-              "name": "ConversionCustomEvent8Ecpa"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_8_ROAS",
-              "name": "ConversionCustomEvent8Roas"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_8_TOTAL_ITEMS",
-              "name": "ConversionCustomEvent8TotalItems"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_8_TOTAL_VALUE",
-              "name": "ConversionCustomEvent8TotalValue"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_8_VIEWS",
-              "name": "ConversionCustomEvent8Views"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_9_AVG_VALUE",
-              "name": "ConversionCustomEvent9AvgValue"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_9_CLICKS",
-              "name": "ConversionCustomEvent9Clicks"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_9_ECPA",
-              "name": "ConversionCustomEvent9Ecpa"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_9_ROAS",
-              "name": "ConversionCustomEvent9Roas"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_9_TOTAL_ITEMS",
-              "name": "ConversionCustomEvent9TotalItems"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_9_TOTAL_VALUE",
-              "name": "ConversionCustomEvent9TotalValue"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_EVENT_9_VIEWS",
-              "name": "ConversionCustomEvent9Views"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_TOTAL_ITEMS",
-              "name": "ConversionCustomTotalItems"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_TOTAL_VALUE",
-              "name": "ConversionCustomTotalValue"
-            },
-            {
-              "value": "CONVERSION_CUSTOM_VIEWS",
-              "name": "ConversionCustomViews"
             },
             {
               "value": "CONVERSION_LEAD_AVG_VALUE",
@@ -44374,6 +43461,112 @@
           ]
         }
       },
+      "IsRichtext": {
+        "examples": [
+          true
+        ],
+        "type": [
+          "null",
+          "boolean"
+        ],
+        "description": "Whether the text post body uses richtext."
+      },
+      "ProfileId": {
+        "examples": [
+          "t2_1a2b3c"
+        ],
+        "pattern": "^t2_.*",
+        "type": [
+          "null",
+          "string"
+        ],
+        "description": "The post\u0027s profile ID.",
+        "readOnly": true
+      },
+      "ThumbnailUrl": {
+        "examples": [
+          "https://example.com/image.jpg"
+        ],
+        "type": [
+          "null",
+          "string"
+        ],
+        "description": "The post\u0027s thumbnail URL. Required for video posts. See the [thumbnail requirements for your ad type](https://business.reddithelp.com/s/article/Reddit-Ad-Unit-Specifications#ad-types)."
+      },
+      "ComponentsSchemaPostCreation": {
+        "title": "PostCreation",
+        "type": "object",
+        "properties": {
+          "allow_comments": {
+            "examples": [
+              true
+            ],
+            "type": "boolean",
+            "description": "Whether comments are allowed on the post. See how to [manage comments](https://business.reddithelp.com/s/article/Managing-ads-with-comments-on)."
+          },
+          "body": {
+            "examples": [
+              "This is the body of the example post."
+            ],
+            "maxLength": 40000,
+            "type": "string",
+            "description": "The content for text posts."
+          },
+          "content": {
+            "maxItems": 40,
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ContentItem"
+            },
+            "description": "The post\u0027s content. Image, video, and text posts support only 1 item."
+          },
+          "created_at": {
+            "title": "CreatedAt",
+            "type": "string",
+            "description": "When this entity was created ([ISO 8601](https://www.iso.org/iso-8601-date-and-time-format.html)).",
+            "format": "date-time",
+            "readOnly": true,
+            "example": "2023-03-27T21:18:39Z"
+          },
+          "headline": {
+            "examples": [
+              "Example post"
+            ],
+            "type": "string",
+            "description": "The post\u0027s title."
+          },
+          "id": {
+            "examples": [
+              "t3_1a2b3c"
+            ],
+            "pattern": "^t3_.*",
+            "type": "string",
+            "description": "The post ID.",
+            "readOnly": true
+          },
+          "is_richtext": {
+            "$ref": "#/components/schemas/IsRichtext"
+          },
+          "post_url": {
+            "examples": [
+              "https://www.reddit.com/r/u_adsapi/comments/1a2b3c/example_post/"
+            ],
+            "type": "string",
+            "description": "The post URL.",
+            "readOnly": true
+          },
+          "profile_id": {
+            "$ref": "#/components/schemas/ProfileId"
+          },
+          "thumbnail_url": {
+            "$ref": "#/components/schemas/ThumbnailUrl"
+          },
+          "type": {
+            "$ref": "#/components/schemas/ComponentsSchemaPostCreationType"
+          }
+        },
+        "additionalProperties": false
+      },
       "ComponentsEnumsTextFormat": {
         "enum": [
           "PLAIN_TEXT",
@@ -45594,6 +44787,56 @@
             "type": "integer",
             "description": "The time zone\u0027s offset (seconds).",
             "readOnly": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "ContentItem": {
+        "type": "object",
+        "properties": {
+          "call_to_action": {
+            "$ref": "#/components/schemas/ComponentsEnumsCallToAction"
+          },
+          "caption": {
+            "examples": [
+              "This is the caption for the image."
+            ],
+            "maxLength": 180,
+            "type": [
+              "null",
+              "string"
+            ],
+            "description": "A carousel image\u0027s caption."
+          },
+          "destination_url": {
+            "examples": [
+              "https://example.com"
+            ],
+            "type": [
+              "null",
+              "string"
+            ],
+            "description": "The URL to navigate users to on click. Required for image and carousel posts."
+          },
+          "display_url": {
+            "examples": [
+              "https://example.com"
+            ],
+            "type": [
+              "null",
+              "string"
+            ],
+            "description": "Shows instead of the destination URL. Must match the destination URL domain."
+          },
+          "media_url": {
+            "examples": [
+              "https://example.com/image.jpg"
+            ],
+            "type": [
+              "null",
+              "string"
+            ],
+            "description": "The post\u0027s media URL. Required for image, video and carousel posts."
           }
         },
         "additionalProperties": false
@@ -54381,7 +53624,7 @@
             "items": {
               "$ref": "#/components/schemas/ComponentsEnumsReportBreakdown"
             },
-            "description": "Aggregations summarizing specific metrics or statistics. Up to **3 items** (4 with \u0060COUNTRY\u0060 and \u0060REGION\u0060) can be chosen.\n\n\u003E **Important:** Starting December 8, 2026, the following requests will return a \u0060400 Bad Request\u0060:\n\n- Requests using \u0060HOUR\u0060 for a range longer than 7 days. The requested range can be any continuous 7-day period.\n- Requests containing more than 1 of \u0060KEYWORD\u0060, \u0060COMMUNITY\u0060 (legacy \u0060SUBREDDIT\u0060), \u0060INTEREST\u0060, or \u0060LANGUAGE\u0060.\n- Requests that combine any of those 4 breakdowns with \u0060DMA\u0060 (\u0060METRO\u0060), \u0060REGION\u0060, \u0060GALLERY_ITEM_ID\u0060 (\u0060CAROUSEL_CARD\u0060), \u0060OS_TYPE\u0060, or \u0060COUNTRY\u0060.\n\n[Review the upcoming Reporting API changes and migration guidance](https://ads-api.reddit.com/docs/v3/guides/programs/reporting/upcoming-reporting-api-changes).\n"
+            "description": "Aggregations summarizing specific metrics or statistics. Up to **3 items** (4 with \u0060COUNTRY\u0060 and \u0060REGION\u0060) can be chosen.\n\nRequests return \u0060400 Bad Request\u0060 in these cases.\n\n- Requests use \u0060HOUR\u0060 for a date range longer than 7 days. Split longer ranges into requests of 7 days or less.\n- Requests contain more than 1 of \u0060KEYWORD\u0060, \u0060COMMUNITY\u0060 (legacy \u0060SUBREDDIT\u0060), \u0060INTEREST\u0060, or \u0060LANGUAGE\u0060.\n- Requests combine any of those breakdowns with \u0060DMA\u0060 (\u0060METRO\u0060), \u0060REGION\u0060, \u0060GALLERY_ITEM_ID\u0060 (\u0060CAROUSEL_CARD\u0060), \u0060OS_TYPE\u0060, or \u0060COUNTRY\u0060.\n"
           },
           "custom_column_ids": {
             "examples": [
@@ -54407,7 +53650,7 @@
             "items": {
               "$ref": "#/components/schemas/ComponentsEnumsReportField"
             },
-            "description": "Fields to return in your metrics. \n\u003E **Important:** \u0060CLICK_ATTRIBUTION_WINDOW\u0060, \u0060VIEW_ATTRIBUTION_WINDOW\u0060, \u0060GALLERY_ITEM_CAPTION\u0060, and slot-based custom conversion event fields matching \u0060CONVERSION_CUSTOM_EVENT_1_*\u0060 through \u0060CONVERSION_CUSTOM_EVENT_20_*\u0060 are **legacy fields**. Use \u0060conversion_custom_events\u0060 to request custom conversion events by name going forward.\n"
+            "description": "Fields to return in your metrics.\n\nRequests that select any of these fields return \u0060400 Bad Request\u0060.\n\n- Unified app-install fields in the form \u0060APP_INSTALL_\u003CEVENT\u003E_COUNT\u0060, \u0060APP_INSTALL_\u003CEVENT\u003E_ECPA\u0060, or \u0060APP_INSTALL_\u003CEVENT\u003E_CVR\u0060, where \u0060\u003CEVENT\u003E\u0060 is \u0060INSTALL\u0060, \u0060SIGN_UP\u0060, \u0060APP_LAUNCH\u0060, \u0060SEARCH\u0060, \u0060VIEW_CONTENT\u0060, \u0060ADD_PAYMENT_INFO\u0060, \u0060ADD_TO_CART\u0060, \u0060PURCHASE\u0060, \u0060COMPLETED_TUTORIAL\u0060, \u0060LEVEL_ACHIEVED\u0060, or \u0060SPEND_CREDITS\u0060. The same applies to \u0060APP_INSTALL_REVENUE\u0060, \u0060APP_INSTALL_TOTAL_CONVERSIONS\u0060, and \u0060APP_INSTALL_ROAS_DOUBLE\u0060.\n- Legacy aggregate fields \u0060CONVERSION_CUSTOM_AVG_VALUE\u0060, \u0060CONVERSION_CUSTOM_CLICKS\u0060, \u0060CONVERSION_CUSTOM_ECPA\u0060, \u0060CONVERSION_CUSTOM_TOTAL_ITEMS\u0060, \u0060CONVERSION_CUSTOM_TOTAL_VALUE\u0060, and \u0060CONVERSION_CUSTOM_VIEWS\u0060.\n- Numbered custom conversion fields \u0060CONVERSION_CUSTOM_EVENT_1_*\u0060 through \u0060CONVERSION_CUSTOM_EVENT_20_*\u0060.\n\nUse attribution-specific app-install fields such as \u0060APP_INSTALL_MMP_INSTALL_COUNT\u0060 or \u0060APP_INSTALL_SKAN_INSTALL_COUNT\u0060.\n[Request custom conversion metrics by event name](https://ads-api.reddit.com/docs/v3/guides/programs/reporting/get-custom-event-report#name-key-structure) in \u0060conversion_custom_events\u0060.\n\n\u0060CLICK_ATTRIBUTION_WINDOW\u0060, \u0060VIEW_ATTRIBUTION_WINDOW\u0060, and \u0060GALLERY_ITEM_CAPTION\u0060 are legacy fields.\n"
           },
           "filter": {
             "examples": [
@@ -59725,6 +58968,7 @@
         "enum": [
           "CAROUSEL",
           "IMAGE",
+          "INTERACTIVE",
           "TEXT",
           "VIDEO"
         ],
@@ -59741,6 +58985,10 @@
             {
               "value": "IMAGE",
               "name": "Image"
+            },
+            {
+              "value": "INTERACTIVE",
+              "name": "Interactive"
             },
             {
               "value": "TEXT",
@@ -60044,6 +59292,41 @@
             {
               "value": "CTA",
               "name": "Cta"
+            }
+          ]
+        }
+      },
+      "ComponentsSchemaPostCreationType": {
+        "examples": [
+          "IMAGE"
+        ],
+        "enum": [
+          "CAROUSEL",
+          "IMAGE",
+          "TEXT",
+          "VIDEO"
+        ],
+        "type": "string",
+        "description": "The [post type](https://business.reddithelp.com/s/article/Reddit-Ad-Unit-Specifications#ad-types).",
+        "x-ms-enum": {
+          "name": "ComponentsSchemaPostCreationType",
+          "modelAsString": false,
+          "values": [
+            {
+              "value": "CAROUSEL",
+              "name": "Carousel"
+            },
+            {
+              "value": "IMAGE",
+              "name": "Image"
+            },
+            {
+              "value": "TEXT",
+              "name": "Text"
+            },
+            {
+              "value": "VIDEO",
+              "name": "Video"
             }
           ]
         }
@@ -64773,6 +64056,44 @@
       "description": "Optional client-provided reference echoed from the upload request.",
       "readOnly": true,
       "example": "sofa_123"
+    },
+    "AllowComments": {
+      "examples": [
+        true
+      ],
+      "type": "boolean",
+      "description": "Whether comments are allowed on the post. See how to [manage comments](https://business.reddithelp.com/s/article/Managing-ads-with-comments-on)."
+    },
+    "Body": {
+      "examples": [
+        "This is the body of the example post."
+      ],
+      "maxLength": 40000,
+      "type": "string",
+      "description": "The content for text posts."
+    },
+    "Content": {
+      "maxItems": 40,
+      "type": "array",
+      "items": {
+        "$ref": "#/components/schemas/ContentItem"
+      },
+      "description": "The post\u0027s content. Image, video, and text posts support only 1 item."
+    },
+    "Headline": {
+      "examples": [
+        "Example post"
+      ],
+      "type": "string",
+      "description": "The post\u0027s title."
+    },
+    "PostUrl2": {
+      "examples": [
+        "https://www.reddit.com/r/u_adsapi/comments/1a2b3c/example_post/"
+      ],
+      "type": "string",
+      "description": "The post URL.",
+      "readOnly": true
     },
     "ComponentsSchemaPostCreativesDestinationsCallToActionProperty": {
       "title": "PostCreativesDestinationsCallToActionProperty",

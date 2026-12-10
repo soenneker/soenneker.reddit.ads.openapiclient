@@ -15,6 +15,10 @@ namespace Soenneker.Reddit.Ads.OpenApiClient.Models
         #pragma warning disable CS1591
         Image,
         #pragma warning restore CS1591
+        [EnumMember(Value = "INTERACTIVE")]
+        #pragma warning disable CS1591
+        Interactive,
+        #pragma warning restore CS1591
         [EnumMember(Value = "TEXT")]
         #pragma warning disable CS1591
         Text,
