@@ -8545,6 +8545,9 @@
         }
       },
       "AppAttributionType": {
+        "examples": [
+          "CLICK_THROUGH_CONVERSION"
+        ],
         "enum": [
           "ALL_CONVERSION",
           "CLICK_THROUGH_CONVERSION",
@@ -8604,6 +8607,11 @@
         }
       },
       "AppClickAttributionWindow": {
+        "examples": [
+          "DAY",
+          "WEEK",
+          "MONTH"
+        ],
         "enum": [
           "DAY",
           "WEEK",
@@ -8631,6 +8639,11 @@
         }
       },
       "AppViewAttributionWindow": {
+        "examples": [
+          "DAY",
+          "WEEK",
+          "MONTH"
+        ],
         "enum": [
           "DAY",
           "WEEK",
@@ -16588,6 +16601,9 @@
             "$ref": "#/components/schemas/AppViewAttributionWindow"
           },
           "business_id": {
+            "examples": [
+              "1e200a0b-4e98-32cc-dd47-3006e4c85bb2"
+            ],
             "title": "BusinessID",
             "type": "string",
             "description": "The business ID.",
@@ -16781,6 +16797,9 @@
             "$ref": "#/components/schemas/AppViewAttributionWindow"
           },
           "business_id": {
+            "examples": [
+              "1e200a0b-4e98-32cc-dd47-3006e4c85bb2"
+            ],
             "title": "BusinessID",
             "type": "string",
             "description": "The business ID.",
@@ -17921,11 +17940,11 @@
       },
       "ComponentsEnumsViewThroughConversionType": {
         "description": "The type of view-through conversion being measured. For ad groups under CBO campaigns, this field must match the campaign\u0027s \u0060view_through_conversion_type\u0060.",
-        "example": "SEVEN_DAY_CLICKS",
         "x-enumDescriptions": {
           "SEVEN_DAY_CLICKS_ONE_DAY_VIEW": "Required for \u0060CATALOG_SALES\u0060 campaigns with the \u0060PURCHASE\u0060 optimization goal.",
           "null": "For ad groups, inherit the setting from the campaign."
         },
+        "example": "SEVEN_DAY_CLICKS",
         "anyOf": [
           {
             "enum": [
@@ -17934,11 +17953,11 @@
             ],
             "type": "string",
             "description": "The type of view-through conversion being measured. For ad groups under CBO campaigns, this field must match the campaign\u0027s \u0060view_through_conversion_type\u0060.",
-            "example": "SEVEN_DAY_CLICKS",
             "x-enumDescriptions": {
               "SEVEN_DAY_CLICKS_ONE_DAY_VIEW": "Required for \u0060CATALOG_SALES\u0060 campaigns with the \u0060PURCHASE\u0060 optimization goal.",
               "null": "For ad groups, inherit the setting from the campaign."
             },
+            "example": "SEVEN_DAY_CLICKS",
             "x-ms-enum": {
               "name": "ComponentsEnumsViewThroughConversionType",
               "modelAsString": false,
@@ -22033,11 +22052,11 @@
       },
       "ViewThroughConversionType2": {
         "description": "The conversion attribution window. Determines how conversions are counted after a user interacts with an ad. Only available when \u0060is_campaign_budget_optimization\u0060 is \u0060true\u0060.\n\u003E **Important:** This cannot be changed after publishing the campaign.\n",
-        "example": "SEVEN_DAY_CLICKS",
         "x-enumDescriptions": {
           "SEVEN_DAY_CLICKS": "Counts conversions that occur within 7 days of a click.",
           "SEVEN_DAY_CLICKS_ONE_DAY_VIEW": "Counts conversions that occur within 7 days of a click or within 1 day of a view."
         },
+        "example": "SEVEN_DAY_CLICKS",
         "anyOf": [
           {
             "enum": [
@@ -22046,11 +22065,11 @@
             ],
             "type": "string",
             "description": "The conversion attribution window. Determines how conversions are counted after a user interacts with an ad. Only available when \u0060is_campaign_budget_optimization\u0060 is \u0060true\u0060.\n\u003E **Important:** This cannot be changed after publishing the campaign.\n",
-            "example": "SEVEN_DAY_CLICKS",
             "x-enumDescriptions": {
               "SEVEN_DAY_CLICKS": "Counts conversions that occur within 7 days of a click.",
               "SEVEN_DAY_CLICKS_ONE_DAY_VIEW": "Counts conversions that occur within 7 days of a click or within 1 day of a view."
             },
+            "example": "SEVEN_DAY_CLICKS",
             "x-ms-enum": {
               "name": "ViewThroughConversionType2",
               "modelAsString": false,
@@ -22508,6 +22527,9 @@
             "readOnly": true
           },
           "business_id": {
+            "examples": [
+              "1e200a0b-4e98-32cc-dd47-3006e4c85bb2"
+            ],
             "type": [
               "null",
               "string"
@@ -22587,11 +22609,11 @@
         "type": "string",
         "description": "The custom audience\u0027s processing status.",
         "readOnly": true,
-        "example": "VALID",
         "x-enumDescriptions": {
           "VALID": "Used only when \u0060size_range_upper\u0060 is at least 1,000 users.",
           "NOT_ENOUGH_MATCHES_ERROR": "Used when \u0060size_range_upper\u0060 is less than 1,000 users."
         },
+        "example": "VALID",
         "x-ms-enum": {
           "name": "Status",
           "modelAsString": false,
@@ -22636,6 +22658,9 @@
         }
       },
       "BusinessId2": {
+        "examples": [
+          "1e200a0b-4e98-32cc-dd47-3006e4c85bb2"
+        ],
         "type": [
           "null",
           "string"
@@ -23799,6 +23824,9 @@
         "type": "object",
         "properties": {
           "business_id": {
+            "examples": [
+              "1e200a0b-4e98-32cc-dd47-3006e4c85bb2"
+            ],
             "title": "BusinessID",
             "type": "string",
             "description": "The business ID.",
@@ -24294,12 +24322,12 @@
         ],
         "type": "string",
         "description": "A field to return in the report metrics. Use \u0060conversion_custom_events\u0060 to request\ncustom conversion events by name.\n",
-        "example": "CPC",
         "x-enumDescriptions": {
           "CLICK_ATTRIBUTION_WINDOW": "Legacy field.",
           "VIEW_ATTRIBUTION_WINDOW": "Legacy field.",
           "GALLERY_ITEM_CAPTION": "Legacy field."
         },
+        "example": "CPC",
         "x-ms-enum": {
           "name": "ComponentsEnumsReportField",
           "modelAsString": false,
@@ -39789,6 +39817,9 @@
             "description": "The ID of the member that created the business."
           },
           "id": {
+            "examples": [
+              "1e200a0b-4e98-32cc-dd47-3006e4c85bb2"
+            ],
             "title": "BusinessID",
             "type": "string",
             "description": "The business ID.",
@@ -39922,6 +39953,9 @@
             "$ref": "#/components/schemas/ComponentsSchemaAdAccountAppViewAttributionWindow"
           },
           "business_id": {
+            "examples": [
+              "1e200a0b-4e98-32cc-dd47-3006e4c85bb2"
+            ],
             "title": "BusinessID",
             "type": "string",
             "description": "The business ID.",
@@ -40143,6 +40177,9 @@
             "description": "The product catalog ID."
           },
           "business_id": {
+            "examples": [
+              "1e200a0b-4e98-32cc-dd47-3006e4c85bb2"
+            ],
             "title": "BusinessID",
             "type": "string",
             "description": "The business ID.",
@@ -41210,11 +41247,11 @@
       },
       "ComponentsEnumsGoalType": {
         "description": "The goal objective of the ad group.",
-        "example": "IMPRESSIONS",
         "x-enumDescriptions": {
           "LIFETIME_SPEND": "Include \u0060goal_value\u0060 to return metrics other than \u0060min_bid_value\u0060.",
           "DAILY_SPEND": "Include \u0060goal_value\u0060 to return metrics other than \u0060min_bid_value\u0060."
         },
+        "example": "IMPRESSIONS",
         "anyOf": [
           {
             "enum": [
@@ -41228,11 +41265,11 @@
             ],
             "type": "string",
             "description": "The goal objective of the ad group.",
-            "example": "IMPRESSIONS",
             "x-enumDescriptions": {
               "LIFETIME_SPEND": "Include \u0060goal_value\u0060 to return metrics other than \u0060min_bid_value\u0060.",
               "DAILY_SPEND": "Include \u0060goal_value\u0060 to return metrics other than \u0060min_bid_value\u0060."
             },
+            "example": "IMPRESSIONS",
             "x-ms-enum": {
               "name": "ComponentsEnumsGoalType",
               "modelAsString": false,
@@ -43574,11 +43611,11 @@
         ],
         "type": "string",
         "description": "The text format.",
-        "example": "PLAIN_TEXT",
         "x-enumDescriptions": {
           "PLAIN_TEXT": "Provide plain text.",
           "RICH_TEXT_JSON": "Provide a rich-text JSON document serialized as a string."
         },
+        "example": "PLAIN_TEXT",
         "x-ms-enum": {
           "name": "ComponentsEnumsTextFormat",
           "modelAsString": false,
@@ -45192,6 +45229,9 @@
         "description": "The destination for a template ad. Reddit Max template ads do not support a call-to-action value."
       },
       "ComponentsSchemaAdAccountAppAttributionType": {
+        "examples": [
+          "CLICK_THROUGH_CONVERSION"
+        ],
         "enum": [
           "ALL_CONVERSION",
           "CLICK_THROUGH_CONVERSION",
@@ -45219,6 +45259,11 @@
         }
       },
       "ComponentsSchemaAdAccountAppClickAttributionWindow": {
+        "examples": [
+          "DAY",
+          "WEEK",
+          "MONTH"
+        ],
         "enum": [
           "DAY",
           "WEEK",
@@ -45246,6 +45291,11 @@
         }
       },
       "ComponentsSchemaAdAccountAppViewAttributionWindow": {
+        "examples": [
+          "DAY",
+          "WEEK",
+          "MONTH"
+        ],
         "enum": [
           "DAY",
           "WEEK",
@@ -56748,11 +56798,11 @@
       },
       "ComponentsSchemaCampaignViewThroughConversionType": {
         "description": "The conversion attribution window. Determines how conversions are counted after a user interacts with an ad. Only available when \u0060is_campaign_budget_optimization\u0060 is \u0060true\u0060.\n\u003E **Important:** This cannot be changed after publishing the campaign.\n",
-        "example": "SEVEN_DAY_CLICKS",
         "x-enumDescriptions": {
           "SEVEN_DAY_CLICKS": "Counts conversions that occur within 7 days of a click.",
           "SEVEN_DAY_CLICKS_ONE_DAY_VIEW": "Counts conversions that occur within 7 days of a click or within 1 day of a view."
         },
+        "example": "SEVEN_DAY_CLICKS",
         "anyOf": [
           {
             "enum": [
@@ -56761,11 +56811,11 @@
             ],
             "type": "string",
             "description": "The conversion attribution window. Determines how conversions are counted after a user interacts with an ad. Only available when \u0060is_campaign_budget_optimization\u0060 is \u0060true\u0060.\n\u003E **Important:** This cannot be changed after publishing the campaign.\n",
-            "example": "SEVEN_DAY_CLICKS",
             "x-enumDescriptions": {
               "SEVEN_DAY_CLICKS": "Counts conversions that occur within 7 days of a click.",
               "SEVEN_DAY_CLICKS_ONE_DAY_VIEW": "Counts conversions that occur within 7 days of a click or within 1 day of a view."
             },
+            "example": "SEVEN_DAY_CLICKS",
             "x-ms-enum": {
               "name": "ComponentsSchemaCampaignViewThroughConversionType",
               "modelAsString": false,
@@ -57160,11 +57210,11 @@
         "type": "string",
         "description": "The custom audience\u0027s processing status.",
         "readOnly": true,
-        "example": "VALID",
         "x-enumDescriptions": {
           "VALID": "Used only when \u0060size_range_upper\u0060 is at least 1,000 users.",
           "NOT_ENOUGH_MATCHES_ERROR": "Used when \u0060size_range_upper\u0060 is less than 1,000 users."
         },
+        "example": "VALID",
         "x-ms-enum": {
           "name": "ComponentsSchemaCustomAudienceBaseStatus",
           "modelAsString": false,
@@ -57259,8 +57309,8 @@
         ],
         "type": "string",
         "description": "The custom audience type, which must be \u0060CUSTOMER_LIST\u0060.",
-        "example": "CUSTOMER_LIST",
         "x-client-original-const": "CUSTOMER_LIST",
+        "example": "CUSTOMER_LIST",
         "x-ms-enum": {
           "name": "CustomerListType",
           "modelAsString": false,
@@ -57278,8 +57328,8 @@
         ],
         "type": "string",
         "description": "Type of the custom audience. For website retargeting audiences, this API uses the value \u0060PIXEL_RETARGETING\u0060.",
-        "example": "PIXEL_RETARGETING",
         "x-client-original-const": "PIXEL_RETARGETING",
+        "example": "PIXEL_RETARGETING",
         "x-ms-enum": {
           "name": "PixelRetargetingType",
           "modelAsString": false,
@@ -57297,8 +57347,8 @@
         ],
         "type": "string",
         "description": "Type of the custom audience. For engagement retargeting audiences, this value is always ENGAGEMENT_RETARGETING.",
-        "example": "ENGAGEMENT_RETARGETING",
         "x-client-original-const": "ENGAGEMENT_RETARGETING",
+        "example": "ENGAGEMENT_RETARGETING",
         "x-ms-enum": {
           "name": "EngagementRetargetingType",
           "modelAsString": false,
@@ -57316,8 +57366,8 @@
         ],
         "type": "string",
         "description": "Type of the custom audience. For website retargeting audiences, this API uses the value \u0060PIXEL_RETARGETING\u0060.",
-        "example": "PIXEL_RETARGETING",
         "x-client-original-const": "PIXEL_RETARGETING",
+        "example": "PIXEL_RETARGETING",
         "x-ms-enum": {
           "name": "ComponentsSchemaPixelRetargetingCustomAudienceType",
           "modelAsString": false,
@@ -57335,8 +57385,8 @@
         ],
         "type": "string",
         "description": "Type of the custom audience. For engagement retargeting audiences, this value is always ENGAGEMENT_RETARGETING.",
-        "example": "ENGAGEMENT_RETARGETING",
         "x-client-original-const": "ENGAGEMENT_RETARGETING",
+        "example": "ENGAGEMENT_RETARGETING",
         "x-ms-enum": {
           "name": "ComponentsSchemaEngagementRetargetingCustomAudienceType",
           "modelAsString": false,
@@ -58714,8 +58764,8 @@
         ],
         "type": "string",
         "description": "The creative asset type.",
-        "example": "IMAGE",
         "x-client-original-const": "IMAGE",
+        "example": "IMAGE",
         "x-ms-enum": {
           "name": "ImageType",
           "modelAsString": false,
@@ -58733,8 +58783,8 @@
         ],
         "type": "string",
         "description": "The creative asset type.",
-        "example": "VIDEO",
         "x-client-original-const": "VIDEO",
+        "example": "VIDEO",
         "x-ms-enum": {
           "name": "VideoType",
           "modelAsString": false,
@@ -58752,8 +58802,8 @@
         ],
         "type": "string",
         "description": "The creative asset type.",
-        "example": "HEADLINE",
         "x-client-original-const": "HEADLINE",
+        "example": "HEADLINE",
         "x-ms-enum": {
           "name": "HeadlineType",
           "modelAsString": false,
@@ -58771,8 +58821,8 @@
         ],
         "type": "string",
         "description": "The creative asset type.",
-        "example": "CTA",
         "x-client-original-const": "CTA",
+        "example": "CTA",
         "x-ms-enum": {
           "name": "CtaType",
           "modelAsString": false,
@@ -58852,13 +58902,13 @@
         ],
         "type": "string",
         "description": "Machine-readable failure category for a terminal poster generation job.\nUse this value to decide whether to verify the source URL, submit a different\nvideo, or retry the same source. See the [video specifications](https://business.reddithelp.com/s/article/video-ad-specifications).\n",
-        "example": "VIDEO_DOWNLOAD_FAILED",
         "x-enumDescriptions": {
           "VIDEO_DOWNLOAD_FAILED": "The source video did not exist or is inaccessible.",
           "VIDEO_TOO_LARGE": "The source video exceeds the file maximum of 1 GB.",
           "VIDEO_PROCESSING_FAILED": "Use a different source video.",
           "INTERNAL_ERROR": "Start a new job with the same source."
         },
+        "example": "VIDEO_DOWNLOAD_FAILED",
         "x-ms-enum": {
           "name": "ComponentsSchemaGeneratedPostersJobErrorCode",
           "modelAsString": false,
@@ -59226,8 +59276,8 @@
         ],
         "type": "string",
         "description": "The type of the asset.",
-        "example": "IMAGE",
         "x-client-original-const": "IMAGE",
+        "example": "IMAGE",
         "x-ms-enum": {
           "name": "ComponentsSchemaAssetLibraryNewImageAssetType",
           "modelAsString": false,
@@ -59245,8 +59295,8 @@
         ],
         "type": "string",
         "description": "The type of the asset.",
-        "example": "VIDEO",
         "x-client-original-const": "VIDEO",
+        "example": "VIDEO",
         "x-ms-enum": {
           "name": "ComponentsSchemaAssetLibraryNewVideoAssetType",
           "modelAsString": false,
@@ -59264,8 +59314,8 @@
         ],
         "type": "string",
         "description": "The type of the asset.",
-        "example": "HEADLINE",
         "x-client-original-const": "HEADLINE",
+        "example": "HEADLINE",
         "x-ms-enum": {
           "name": "ComponentsSchemaAssetLibraryNewHeadlineAssetType",
           "modelAsString": false,
@@ -59283,8 +59333,8 @@
         ],
         "type": "string",
         "description": "The type of the asset.",
-        "example": "CTA",
         "x-client-original-const": "CTA",
+        "example": "CTA",
         "x-ms-enum": {
           "name": "ComponentsSchemaAssetLibraryNewCtaAssetType",
           "modelAsString": false,
@@ -61968,6 +62018,9 @@
       "format": "uuid"
     },
     "Id": {
+      "examples": [
+        "1e200a0b-4e98-32cc-dd47-3006e4c85bb2"
+      ],
       "title": "BusinessID",
       "type": "string",
       "description": "The business ID.",
@@ -61975,6 +62028,9 @@
       "readOnly": true
     },
     "BusinessId": {
+      "examples": [
+        "1e200a0b-4e98-32cc-dd47-3006e4c85bb2"
+      ],
       "title": "BusinessID",
       "type": "string",
       "description": "The business ID.",
@@ -64551,6 +64607,9 @@
       }
     },
     "ComponentsSchemaBusinessIdComposed": {
+      "examples": [
+        "1e200a0b-4e98-32cc-dd47-3006e4c85bb2"
+      ],
       "title": "BusinessID",
       "type": "string",
       "description": "The business ID.",
@@ -64558,6 +64617,9 @@
       "readOnly": true
     },
     "ComponentsSchemaAdAccountBusinessId": {
+      "examples": [
+        "1e200a0b-4e98-32cc-dd47-3006e4c85bb2"
+      ],
       "title": "BusinessID",
       "type": "string",
       "description": "The business ID.",
@@ -64565,6 +64627,9 @@
       "readOnly": true
     },
     "ComponentsSchemaProductCatalogBusinessId": {
+      "examples": [
+        "1e200a0b-4e98-32cc-dd47-3006e4c85bb2"
+      ],
       "title": "BusinessID",
       "type": "string",
       "description": "The business ID.",
