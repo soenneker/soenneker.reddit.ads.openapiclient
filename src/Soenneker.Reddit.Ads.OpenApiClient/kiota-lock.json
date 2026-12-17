@@ -1,8 +1,8 @@
 {
-  "descriptionHash": "50793BA1F863F819282D900CE60A7461C4F4F86D9DE0C82A84E2EC3F1C300D97BD738528922190C584A2780796B63C4FFA98545D2835D4A770896801707A9C73",
+  "descriptionHash": "8D790A83A39037AA52C63586BC050DBE6D0BF2E8AEF6A5537C9B12FAFD875BCCA594BE347CA34FE54C4D91BE14B5F42A6EB6C2DFD106E85F87736292249E32AD",
   "descriptionLocation": "../../openapi.fixed.json",
   "lockFileVersion": "1.0.0",
-  "kiotaVersion": "1.39.0",
+  "kiotaVersion": "1.40.0",
   "clientClassName": "RedditAdsOpenApiClient",
   "typeAccessModifier": "Public",
   "clientNamespaceName": "Soenneker.Reddit.Ads.OpenApiClient",
